@@ -32,7 +32,7 @@ fonts = rd("fonts.html")
 style = "<style>\n" + rd("base.css") + rd("theme.css") + rd("corp.css") + rd("palette.css") + "</style>"
 header = f'''<header class="hd" id="top"><div class="w">
   <a class="logo" href="/" aria-label="Samecall トップ">{WM}</a>
-  <nav class="cnav" aria-label="メイン"><a href="/#mission">ミッション</a><a href="/#business">事業</a><a href="/#company">会社概要</a></nav>
+  <nav class="cnav" aria-label="メイン"><a href="/#mission">ミッション</a><a href="/#solution">ソリューション</a><a href="/#business">事業</a><a href="/#company">会社概要</a></nav>
   <div class="acts"><a class="btn sm" href="/contact">お問い合わせ</a></div>
 </div></header>'''
 footer = f'''<footer><div class="w">

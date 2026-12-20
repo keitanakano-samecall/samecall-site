@@ -9,12 +9,61 @@
 </section>
 
 <section class="msn" id="mission"><div class="w">
-  <p class="en">MISSION</p>
-  <div>
-    <h2>判断を、人から組織の資産に。</h2>
-    <p>担当が替わるたびに、顧客との約束や判断の理由が失われていく。AIに任せようにも、任せる基準が決まっていない。Samecallは、日々の判断を理由と決めた人つきで記録し、誰が担当しても、AIが動いても、同じ答えが返る組織をつくります。</p>
+  <div class="vr">
+    <p class="en">VISION</p>
+    <div>
+      <h2>人とAIの役割分担を、<br>いつも最適に。</h2>
+      <p>AIにできることは日々広がっています。どこまでをAIに任せ、どこからを人が担うのか。その境界を、AIの進化に合わせて引き直し続けられる組織をつくります。</p>
+    </div>
+  </div>
+  <div class="vr">
+    <p class="en">MISSION</p>
+    <div>
+      <h2>判断を、見えるようにする。</h2>
+      <p>誰が、何を、なぜ決めたのか。判断が見えていれば、AIに任せられる範囲がわかり、担当が替わっても同じ答えが返ります。</p>
+    </div>
   </div>
 </div></section>
+
+<section class="sec sol" id="solution"><div class="w">
+  <div class="ttl"><h2>ソリューション</h2></div>
+  <ol class="wfs" id="wfs">
+    <li><b>01</b><span>収集</span><small>メール・チャット・CRMから判断を拾う</small></li>
+    <li><b>02</b><span>可視化</span><small>理由と決めた人つきで台帳に残す</small></li>
+    <li><b>03</b><span>AI</span><small>同じ基準でAIが答え、迷えば人へ</small></li>
+  </ol>
+  <div class="wf" id="wf" aria-hidden="true">
+    <div class="mb"><i></i><i></i><i></i><span>Samecall</span></div>
+    <div class="xwg">
+      <div class="xc">
+        <h5><b>01</b>収集</h5>
+        <div class="xfr" data-k="1"><span class="xtg">Slack</span><p><small>#営業</small>B物産の値引きは7%までで</p></div>
+        <div class="xfr" data-k="2"><span class="xtg">Gmail</span><p><small>B物産 様</small>お詫び文は社長名で送付</p></div>
+        <div class="xfr" data-k="3"><span class="xtg">CRM</span><p><small>商談メモ</small>C建設は年度末に更新判断</p></div>
+      </div>
+      <div class="xcn" data-a="4"><i></i></div>
+      <div class="xc">
+        <h5><b>02</b>可視化</h5>
+        <div class="xjc" data-k="5"><b>B物産の値引きは7%まで</b><dl class="xjf" data-k="6"><dt>理由</dt><dd>年間契約・取引3年目</dd><dt>決めた人</dt><dd>長谷川 管理本部長</dd></dl></div>
+        <div class="xjc" data-k="7"><b>お詫び文は社長名で配信</b><dl class="xjf" data-k="7"><dt>理由</dt><dd>取引先の役員宛て</dd><dt>決めた人</dt><dd>青木 社長</dd></dl></div>
+        <div class="xsb" data-k="8"><div class="xsl"><span>AIに任せる</span><span>人が判断</span></div><div class="xbar"><i></i></div></div>
+      </div>
+      <div class="xcn" data-a="9"><i></i></div>
+      <div class="xc">
+        <h5><b>03</b>AI</h5>
+        <div class="xar q" data-k="10"><span class="xbd">依頼</span><p>B物産から10%値引きの相談</p></div>
+        <div class="xar a" data-k="11"><span class="xbd">AI</span><p>7%までで回答<small>根拠：長谷川 管理本部長の判断</small></p></div>
+        <div class="xar q" data-k="12"><span class="xbd">依頼</span><p>新規取引先から値引きの相談</p></div>
+        <div class="xar h" data-k="13"><span class="xbd">人へ</span><p>判断なし<small>長谷川 管理本部長に確認</small></p></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+<script>(()=>{const w=document.getElementById("wf"),st=[...document.querySelectorAll("#wfs li")],it=[...w.querySelectorAll("[data-k]")],cn=[...w.querySelectorAll(".xcn")],END=17;let k=0,t=null;
+const set=n=>{k=n;it.forEach(e=>e.classList.toggle("on",+e.dataset.k<=k));cn.forEach(e=>e.classList.toggle("on",k>=+e.dataset.a&&k<+e.dataset.a+2));const s=k<5?0:k<9?1:2;st.forEach((e,i)=>{e.classList.toggle("on",i===s);e.classList.toggle("dn",i<s)})};
+if(matchMedia("(prefers-reduced-motion: reduce)").matches){set(13);cn.forEach(e=>e.classList.remove("on"));st.forEach(e=>{e.classList.remove("dn");e.classList.add("on")});return}
+const tick=()=>{set(k>=END?0:k+1)};set(0);
+new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){if(!t)t=setInterval(tick,700)}else{clearInterval(t);t=null}}),{threshold:.3}).observe(w)})();</script>
 
 <section class="sec" id="business"><div class="w">
   <div class="ttl"><h2>事業</h2></div>
