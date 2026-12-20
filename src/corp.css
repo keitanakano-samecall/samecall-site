@@ -127,3 +127,5 @@ footer .wm{color:#fff}
 @media(max-width:1000px){.pns{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.pns{grid-template-columns:minmax(0,1fr)}.pns li{padding:18px;gap:10px}}
 .xjc.xng{border-left-color:#B42318}.xjc.xng>b{color:#B42318}
+
+.ftag{margin:14px 0 0;color:#fff;font-size:.95rem;font-weight:700;letter-spacing:.04em}
