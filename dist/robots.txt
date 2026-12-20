@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://samecall.ai/sitemap.xml
