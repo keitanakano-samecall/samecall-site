@@ -38,7 +38,7 @@ header = f'''<header class="hd" id="top"><div class="w">
 footer = f'''<footer><div class="w">
   <div class="fg">
     <div><a class="logo" href="/" aria-label="Samecall トップ">{WM}</a></div>
-    <div><h4>会社</h4><ul><li><a href="/#mission">ミッション</a></li><li><a href="/#rolebaton">Rolebaton</a></li><li><a href="/#company">会社概要</a></li></ul></div>
+    <div><h4>会社</h4><ul><li><a href="/#mission">ミッション</a></li><li><a href="/#solution">ソリューション</a></li><li><a href="/#company">会社概要</a></li></ul></div>
     <div><h4>サービス</h4><ul><li><a href="{E(cfg["service_url"])}">Rolebaton</a></li></ul></div>
     <div><h4>お問い合わせ</h4><ul><li><a href="/contact">お問い合わせ</a></li><li><a href="/privacy">個人情報の取り扱い</a></li></ul></div>
   </div>
