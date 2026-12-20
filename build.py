@@ -26,7 +26,7 @@ def head_meta(title, desc, path):
 
 MARK = lambda w, a="#032D60", b="#0176D3": f'<svg width="{w}" height="{w}" viewBox="0 0 64 64" aria-hidden="true"><g transform="rotate(-35 32 32)"><rect x="6" y="15" width="52" height="14" rx="7" fill="{a}"/><rect x="6" y="35" width="52" height="14" rx="7" fill="{b}"/></g></svg>'
 fonts = rd("fonts.html")
-style = "<style>\n" + rd("base.css") + rd("corp.css") + "</style>"
+style = "<style>\n" + rd("base.css") + rd("corp.css") + rd("theme.css") + "</style>"
 header = f'''<header class="hd" id="top"><div class="w">
   <a class="logo" href="/">{MARK(28)}SameCall</a>
   <nav class="cnav" aria-label="メイン"><a href="/#business">事業</a><a href="/#company">会社概要</a></nav>
@@ -216,10 +216,10 @@ TOP = f'''<!DOCTYPE html>
 <body>
 {header}
 <main>
-{rd("top.html").replace("{{LAND}}", rd("land_hero.svg")).replace("{{LAND2}}", rd("land_cta.svg")).replace("{{SERVICE_URL}}", E(cfg["service_url"])).replace("{{MARK}}", MARK(30)).replace("{{COMPANY}}", E(cfg["company"])).replace("{{REP}}", E(cfg["representative"]))}
+{rd("top.html").replace("{{SERVICE_URL}}", E(cfg["service_url"])).replace("{{MARK}}", MARK(30)).replace("{{COMPANY}}", E(cfg["company"])).replace("{{REP}}", E(cfg["representative"]))}
 </main>
 {footer}
-</body>
+{rd("theme.js.html")}</body>
 </html>
 '''
 
