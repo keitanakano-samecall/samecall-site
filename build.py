@@ -1,4 +1,4 @@
-"""SameCall 会社サイトのビルド。
+"""Samecall 会社サイトのビルド。
 python3 build.py  →  dist/ に公開用一式を作る。設定は config.json。"""
 import html, json, os, re, shutil, sys
 
@@ -13,7 +13,7 @@ def head_meta(title, desc, path):
     m = f'''<title>{E(title)}</title>
 <meta name="description" content="{E(desc)}">
 <link rel="canonical" href="{BASE}{path}">
-<meta property="og:type" content="website"><meta property="og:site_name" content="SameCall"><meta property="og:locale" content="ja_JP">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Samecall"><meta property="og:locale" content="ja_JP">
 <meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}">
 <meta property="og:url" content="{BASE}{path}"><meta property="og:image" content="{BASE}/ogp.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -26,23 +26,23 @@ def head_meta(title, desc, path):
 
 # Rolebaton のロゴ（3色）
 MARK = lambda w, cid="rbm": f'<svg width="{w}" height="{w}" viewBox="0 0 64 64" aria-hidden="true"><defs><clipPath id="{cid}"><rect x="4" y="17" width="38" height="20" rx="10"/></clipPath></defs><g transform="rotate(-30 32 32)"><rect x="4" y="17" width="38" height="20" rx="10" fill="#14213D"/><rect x="22" y="27" width="38" height="20" rx="10" fill="#1F5EFF"/><g clip-path="url(#{cid})"><rect x="22" y="27" width="38" height="20" rx="10" fill="#F0A030"/></g></g></svg>'
-# SameCall の文字ロゴ（ll を2本のバトンに）
-WM = '<span class="wm" role="img" aria-label="SameCall"><span aria-hidden="true">SameCa</span><i aria-hidden="true"></i><i aria-hidden="true"></i></span>'
+# Samecall の文字ロゴ（ll を2本のバトンに）
+WM = '<span class="wm" role="img" aria-label="Samecall"><span aria-hidden="true">Sameca</span><i aria-hidden="true"></i><i aria-hidden="true"></i></span>'
 fonts = rd("fonts.html")
 style = "<style>\n" + rd("base.css") + rd("theme.css") + rd("corp.css") + "</style>"
 header = f'''<header class="hd" id="top"><div class="w">
-  <a class="logo" href="/" aria-label="SameCall トップ">{WM}</a>
+  <a class="logo" href="/" aria-label="Samecall トップ">{WM}</a>
   <nav class="cnav" aria-label="メイン"><a href="/#mission">ミッション</a><a href="/#business">事業</a><a href="/#company">会社概要</a></nav>
   <div class="acts"><a class="btn sm" href="/contact">お問い合わせ</a></div>
 </div></header>'''
 footer = f'''<footer><div class="w">
   <div class="fg">
-    <div><a class="logo" href="/" aria-label="SameCall トップ">{WM}</a></div>
+    <div><a class="logo" href="/" aria-label="Samecall トップ">{WM}</a></div>
     <div><h4>会社</h4><ul><li><a href="/#mission">ミッション</a></li><li><a href="/#business">事業</a></li><li><a href="/#company">会社概要</a></li></ul></div>
     <div><h4>サービス</h4><ul><li><a href="{E(cfg["service_url"])}">Rolebaton</a></li></ul></div>
     <div><h4>お問い合わせ</h4><ul><li><a href="/contact">お問い合わせ</a></li><li><a href="/privacy">個人情報の取り扱い</a></li></ul></div>
   </div>
-  <div class="fb"><small>© 2026 SameCall</small></div>
+  <div class="fb"><small>© 2026 Samecall</small></div>
 </div></footer>'''
 
 SUB_CSS = """<style>
@@ -212,7 +212,7 @@ TOP = f'''<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-{head_meta("SameCall｜誰が判断しても、同じ答えに。", "SameCallは、人とAIの共通の判断基準をリアルタイムで管理し、暗黙知の可視化と属人化の防止を実現します。", "/")}
+{head_meta("Samecall｜誰が判断しても、同じ答えに。", "Samecallは、人とAIの共通の判断基準をリアルタイムで管理し、暗黙知の可視化と属人化の防止を実現します。", "/")}
 {fonts}
 {style}
 </head>
@@ -232,9 +232,9 @@ shutil.rmtree(D, ignore_errors=True)
 os.makedirs(D)
 w = lambda name, text: open(os.path.join(D, name), "w").write(text)
 w("index.html", TOP)
-w("contact.html", subpage("お問い合わせ｜SameCall", "SameCallへのお問い合わせはこちらから。", "/contact", CONTACT, script=CONTACT_JS))
-w("privacy.html", subpage("個人情報の取り扱い｜SameCall", "SameCallの個人情報の取り扱いについて。", "/privacy", PRIVACY))
-w("404.html", subpage("ページが見つかりません｜SameCall", "", "/404", NOTFOUND, noindex=True))
+w("contact.html", subpage("お問い合わせ｜Samecall", "Samecallへのお問い合わせはこちらから。", "/contact", CONTACT, script=CONTACT_JS))
+w("privacy.html", subpage("個人情報の取り扱い｜Samecall", "Samecallの個人情報の取り扱いについて。", "/privacy", PRIVACY))
+w("404.html", subpage("ページが見つかりません｜Samecall", "", "/404", NOTFOUND, noindex=True))
 w("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
 w("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
   + "".join(f"<url><loc>{BASE}{p}</loc></url>\n" for p in ["/", "/contact", "/privacy"]) + "</urlset>\n")

@@ -1,4 +1,4 @@
-# SameCall 会社サイト
+# Samecall 会社サイト
 
 - `dist/` … 公開用一式（index / contact / privacy / 404 / OGP画像 / favicon / robots.txt / sitemap.xml / _headers）
 - 元原稿は `src/`（`top.html` が本文、`corp.css` が会社サイト用の見た目、`base.css` は Rolebaton のLPと共通）
