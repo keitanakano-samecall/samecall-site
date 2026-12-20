@@ -17,8 +17,6 @@
 .cta .btn{background:#fff;border-color:#fff;color:var(--ink)}
 .cta .btn:hover{background:var(--blue);border-color:var(--blue);color:#fff}
 footer{background:#0F1115}
-footer .wm{color:#fff}footer .wm i{background:#fff}footer .wm i+i{background:#8FB3D9}
-.wm i+i{background:var(--blue)}
 .f3 li b,.f3 small,.f3 span:first-child{color:var(--blue)}
 .md{background:#fff;border-color:var(--line)}
 .md .mb{background:var(--ink)}

@@ -1,8 +1,6 @@
 /* 会社サイト用 */
-.wm{display:inline-flex;align-items:baseline;font:700 1.35rem/1 var(--fp);letter-spacing:-.025em;color:var(--navy)}
-.wm i{display:inline-block;width:.16em;height:.74em;border-radius:.08em;background:var(--navy);transform:skewX(-14deg);margin-left:.07em}
-.wm i+i{background:var(--blue);margin-left:.08em}
-footer .wm{color:#fff}footer .wm i{background:#fff}footer .wm i+i{background:#7DBEF5}
+.wm{display:block;height:26px;width:auto;color:var(--ink)}
+footer .wm{color:#fff}
 .msn{background:#032D60;color:#fff;padding-block:clamp(72px,9vw,112px)}
 .msn .vr{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:24px}
 .msn .vr+.vr{margin-top:clamp(44px,6vw,72px);padding-top:clamp(44px,6vw,72px);border-top:1px solid rgba(255,255,255,.14)}
