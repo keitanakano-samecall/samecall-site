@@ -212,7 +212,7 @@ TOP = f'''<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-{head_meta("SameCall｜誰が判断しても、同じ答えに。", "SameCallは、組織の判断を記録し、人もAIも同じ基準で動けるチームをつくる会社です。", "/")}
+{head_meta("SameCall｜誰が判断しても、同じ答えに。", "SameCallは、人とAIの共通の判断基準をリアルタイムで管理し、暗黙知の可視化と属人化の防止を実現します。", "/")}
 {fonts}
 {style}
 </head>
