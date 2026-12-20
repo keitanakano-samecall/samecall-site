@@ -34,7 +34,7 @@ header = f'''<header class="hd" id="top"><div class="w">
   <a class="logo" href="/" aria-label="Samecall トップ">{WM}</a>
   <nav class="cnav" aria-label="メイン">
     <div class="dd"><a href="/#solution">ソリューション</a><div class="menu"><ul>
-      <li><a href="{E(cfg["service_url"])}/samecall" style="--d:var(--blue)"><b>組織判断基盤 Samecall</b><small>人とAIの判断基準を、一つにそろえる</small></a></li>
+      <li><a href="{E(cfg["service_url"])}/samecall" style="--d:var(--blue)"><b>判断基準の管理</b><small>人とAIの答えを、一つの基準にそろえる</small></a></li>
       <li><a href="{E(cfg["service_url"])}/spot" style="--d:var(--ink)"><b>引き継ぎ支援</b><small>前任者1名分から、最短5営業日でお渡し</small></a></li>
     </ul></div></div>
     <a href="/#company">会社概要</a><a href="/news">お知らせ</a><a href="/careers">採用</a>
@@ -45,7 +45,7 @@ footer = f'''<footer><div class="w">
   <div class="fg">
     <div><a class="logo" href="/" aria-label="Samecall トップ">{WM}</a><p class="ftag">仕事は、AIで終わらせる。</p></div>
     <div><h4>会社</h4><ul><li><a href="/#solution">ソリューション</a></li><li><a href="/#company">会社概要</a></li><li><a href="/#mission">ミッション・ビジョン</a></li><li><a href="/news">お知らせ</a></li><li><a href="/careers">採用</a></li></ul></div>
-    <div><h4>ソリューション</h4><ul><li><a href="{E(cfg["service_url"])}/samecall">組織判断基盤 Samecall</a></li><li><a href="{E(cfg["service_url"])}/spot">引き継ぎ支援</a></li></ul></div>
+    <div><h4>ソリューション</h4><ul><li><a href="{E(cfg["service_url"])}/samecall">判断基準の管理</a></li><li><a href="{E(cfg["service_url"])}/spot">引き継ぎ支援</a></li></ul></div>
     <div><h4>お問い合わせ</h4><ul><li><a href="{E(cfg["service_url"])}/contact?type=doc">資料請求</a></li><li><a href="/contact">お問い合わせ</a></li><li><a href="/privacy">個人情報の取り扱い</a></li></ul></div>
   </div>
   <div class="fb"><small>© 2026 Samecall</small></div>
@@ -231,7 +231,7 @@ CAREERS = '''<h1>採用</h1>
 <p class="lead">人とAIの役割分担を、いつも最適に。そのための仕組みを、一緒につくる仲間を探しています。</p>
 <div class="card cr">
 <h2>いまのSamecall</h2>
-<p>創業準備中（2027年設立予定）のスタートアップです。人とAIの判断基準をそろえる<a href="/service/samecall">組織判断基盤「Samecall」</a>と、急ぎの<a href="/service/spot">引き継ぎ支援</a>を手がけています。</p>
+<p>創業準備中（2027年設立予定）のスタートアップです。人とAIの答えをそろえる<a href="/service/samecall">判断基準の管理（SaaS）</a>と、急ぎの<a href="/service/spot">引き継ぎ支援</a>を手がけています。</p>
 <h2>こんな方とお話ししたい</h2>
 <ul>
 <li>現場の判断や暗黙知が、人やAIのあいだで食い違う問題に関心がある方</li>
