@@ -3,7 +3,7 @@
     <div>
       <h1><span>誰が判断しても、</span><br><span><em>同じ答え</em>に。</span></h1>
       <p class="ld">Samecallは、人とAIの共通の判断基準をリアルタイムで管理し、暗黙知の可視化と属人化の防止を実現します。</p>
-      <div class="btns"><a class="btn" href="#business">事業を見る</a><a class="btn ol" href="/contact">お問い合わせ</a></div>
+      <div class="btns"><a class="btn" href="#solution">ソリューションを見る</a><a class="btn ol" href="/contact">お問い合わせ</a></div>
     </div>
   </div>
 </section>
@@ -26,31 +26,31 @@
 </div></section>
 
 <section class="sec sol" id="solution"><div class="w">
-  <div class="ttl"><h2>ソリューション</h2></div>
-  <ol class="wfs" id="wfs">
-    <li><b>01</b><span>収集</span><small>メール・チャット・CRMから判断を拾う</small></li>
-    <li><b>02</b><span>可視化</span><small>理由と決めた人つきで台帳に残す</small></li>
-    <li><b>03</b><span>AI</span><small>同じ基準でAIが答え、迷えば人へ</small></li>
+  <div class="ttl"><h2>ソリューション</h2><p>社内のやり取りから判断を集め、理由と決めた人つきで見える化。<br>その基準で、AIが人と同じ答えを返します。</p></div>
+  <ol class="wfs" >
+    <li><b>1</b><span>収集</span><small>メール・チャット・CRMから判断を拾う</small></li>
+    <li><b>2</b><span>可視化</span><small>理由と決めた人つきで台帳に残す</small></li>
+    <li><b>3</b><span>AI</span><small>同じ基準でAIが答え、迷えば人へ</small></li>
   </ol>
-  <div class="wf" id="wf" aria-hidden="true">
+  <div class="wf" aria-hidden="true">
     <div class="mb"><i></i><i></i><i></i><span>Samecall</span></div>
     <div class="xwg">
       <div class="xc">
-        <h5><b>01</b>収集</h5>
+        <h5><b>1</b>収集</h5>
         <div class="xfr" data-k="1"><span class="xtg">Slack</span><p><small>#営業</small>B物産の値引きは7%までで</p></div>
         <div class="xfr" data-k="2"><span class="xtg">Gmail</span><p><small>B物産 様</small>お詫び文は社長名で送付</p></div>
         <div class="xfr" data-k="3"><span class="xtg">CRM</span><p><small>商談メモ</small>C建設は年度末に更新判断</p></div>
       </div>
       <div class="xcn" data-a="4"><i></i></div>
       <div class="xc">
-        <h5><b>02</b>可視化</h5>
+        <h5><b>2</b>可視化</h5>
         <div class="xjc" data-k="5"><b>B物産の値引きは7%まで</b><dl class="xjf" data-k="6"><dt>理由</dt><dd>年間契約・取引3年目</dd><dt>決めた人</dt><dd>長谷川 管理本部長</dd></dl></div>
         <div class="xjc" data-k="7"><b>お詫び文は社長名で配信</b><dl class="xjf" data-k="7"><dt>理由</dt><dd>取引先の役員宛て</dd><dt>決めた人</dt><dd>青木 社長</dd></dl></div>
         <div class="xsb" data-k="8"><div class="xsl"><span>AIに任せる</span><span>人が判断</span></div><div class="xbar"><i></i></div></div>
       </div>
       <div class="xcn" data-a="9"><i></i></div>
       <div class="xc">
-        <h5><b>03</b>AI</h5>
+        <h5><b>3</b>AI</h5>
         <div class="xar q" data-k="10"><span class="xbd">依頼</span><p>B物産から10%値引きの相談</p></div>
         <div class="xar a" data-k="11"><span class="xbd">AI</span><p>7%までで回答<small>根拠：長谷川 管理本部長の判断</small></p></div>
         <div class="xar q" data-k="12"><span class="xbd">依頼</span><p>新規取引先から値引きの相談</p></div>
@@ -59,48 +59,53 @@
     </div>
   </div>
 </div></section>
-<script>(()=>{const w=document.getElementById("wf"),st=[...document.querySelectorAll("#wfs li")],it=[...w.querySelectorAll("[data-k]")],cn=[...w.querySelectorAll(".xcn")],END=17;let k=0,t=null;
-const set=n=>{k=n;it.forEach(e=>e.classList.toggle("on",+e.dataset.k<=k));cn.forEach(e=>e.classList.toggle("on",k>=+e.dataset.a&&k<+e.dataset.a+2));const s=k<5?0:k<9?1:2;st.forEach((e,i)=>{e.classList.toggle("on",i===s);e.classList.toggle("dn",i<s)})};
-if(matchMedia("(prefers-reduced-motion: reduce)").matches){set(13);cn.forEach(e=>e.classList.remove("on"));st.forEach(e=>{e.classList.remove("dn");e.classList.add("on")});return}
-const tick=()=>{set(k>=END?0:k+1)};set(0);
-new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){if(!t)t=setInterval(tick,700)}else{clearInterval(t);t=null}}),{threshold:.3}).observe(w)})();</script>
 
-<section class="sec" id="business"><div class="w">
-  <div class="ttl"><h2>事業</h2></div>
-  <div class="biz2">
-    <div class="bt2">
-      <span class="bl">{{MARK}}Rolebaton</span>
-      <h3>判断がそろうと、<br>チームは強くなる。</h3>
-      <p>顧客との約束や日々の判断を、理由と決めた人つきで記録するサービスです。担当替えの引き継ぎと、AIに任せる基準づくりを支えます。</p>
-      <ol class="f3"><li><span>1</span>顧客ごとに引き継ぐ</li><li><span>2</span>判断の基準をそろえる</li><li><span>3</span>AIに任せる</li></ol>
-      <a class="btn dk" href="{{SERVICE_URL}}">サービスサイトへ →</a>
-    </div>
-    <div class="bv" aria-hidden="true">
-      <div class="md">
-        <div class="mb"><i></i><i></i><i></i><span>Rolebaton ・ 顧客の引き継ぎ書</span></div>
-        <div class="mh"><span class="oi">顧</span><div><small>顧客の引き継ぎ書</small><b>株式会社B物産</b></div><span class="pdf">PDF出力</span></div>
-        <p class="mm"><span><em>契約</em>年額 960万円</span><span><em>前任</em>山本 健</span><span><em>後任</em>中村 さくら</span></p>
-        <h4>約束</h4>
-        <table><thead><tr><th>約束</th><th>決めた人</th><th>引き継ぎ書</th></tr></thead><tbody>
-          <tr><td>更新時の値引き5%</td><td>営業部長</td><td class="ng"><span>記載なし</span></td></tr>
-          <tr><td>月次レポートを毎月5日に送る</td><td>管理本部長</td><td class="ng"><span>記載なし</span></td></tr>
-          <tr><td>障害時は30分以内に電話</td><td>高橋</td><td class="ok">記載あり</td></tr>
-        </tbody></table>
-        <h4>判断</h4>
-        <table class="j"><tbody>
-          <tr><td>見積もりの値引き</td><td>年額の5%までは担当、超える場合は高橋が承認</td></tr>
-          <tr><td>取引先へのお詫び文</td><td>障害で取引先に影響が出たら当社が文案を作り、B物産から配信</td></tr>
-        </tbody></table>
-        <h4>関係者</h4>
-        <table><tbody>
-          <tr><td>青木 社長</td><td>最終決裁</td><td>契約の可否</td></tr>
-          <tr><td>長谷川 管理本部長</td><td>契約・予算の窓口</td><td>予算・更新条件</td></tr>
-          <tr><td>今井 情報システム課</td><td>システム管理者</td><td>設定変更・連携</td></tr>
-        </tbody></table>
+
+<section class="sec sol xrb" id="rolebaton"><div class="w">
+  <div class="ttl"><span class="bl">{{MARK}}Rolebaton</span><h2>急ぎの引き継ぎにも。</h2><p>同じ仕組みで、前任者のやり取りから引き継ぎ書をつくります。<br>前任者1名分から、最短5営業日でお渡しします。</p></div>
+  <ol class="wfs">
+    <li><b>1</b><span>収集</span><small>前任者のメール・チャット・CRMを集める</small></li>
+    <li><b>2</b><span>可視化</span><small>AIが前任者に、判断の理由を質問する</small></li>
+    <li><b>3</b><span>引き継ぎ書</span><small>後任がそのまま使える形にまとめる</small></li>
+  </ol>
+  <div class="wf" aria-hidden="true">
+    <div class="mb"><i></i><i></i><i></i><span>Rolebaton</span></div>
+    <div class="xwg">
+      <div class="xc">
+        <h5><b>1</b>収集</h5>
+        <div class="xfr" data-k="1"><span class="xtg">Slack</span><p><small>#営業</small>1,240件</p></div>
+        <div class="xfr" data-k="2"><span class="xtg">Gmail</span><p><small>B物産ほか</small>3,812件</p></div>
+        <div class="xfr" data-k="3"><span class="xtg">CRM</span><p><small>商談メモ</small>86件</p></div>
+      </div>
+      <div class="xcn" data-a="4"><i></i></div>
+      <div class="xc">
+        <h5><b>2</b>可視化</h5>
+        <div class="xar a" data-k="5"><span class="xbd">AI</span><p>B物産の値引きを7%までにした理由は？</p></div>
+        <div class="xar" data-k="6"><span class="xbd">山本</span><p>年間契約で、取引3年目だから</p></div>
+        <div class="xar a" data-k="7"><span class="xbd">AI</span><p>お詫び文を社長名にする基準は？</p></div>
+        <div class="xar" data-k="8"><span class="xbd">山本</span><p>取引先の役員宛てのとき</p></div>
+      </div>
+      <div class="xcn" data-a="9"><i></i></div>
+      <div class="xc">
+        <h5><b>3</b>引き継ぎ書</h5>
+        <div class="xdoc">
+          <div class="xdh" data-k="10"><small>引き継ぎ書</small><b>株式会社B物産</b></div>
+          <dl>
+            <div data-k="11"><dt>約束</dt><dd>値引きは7%まで<small>年間契約・取引3年目</small></dd></div>
+            <div data-k="12"><dt>判断</dt><dd>お詫び文は社長名で<small>取引先の役員宛て</small></dd></div>
+            <div data-k="13"><dt>関係者</dt><dd>長谷川 管理本部長</dd></div>
+          </dl>
+          <span class="xok" data-k="14">完成</span>
+        </div>
       </div>
     </div>
   </div>
+  <div class="rbl"><a class="btn dk" href="{{SERVICE_URL}}/spot">Rolebatonを見る →</a></div>
 </div></section>
+<script>(()=>{const rm=matchMedia("(prefers-reduced-motion: reduce)").matches;document.querySelectorAll(".wf").forEach(w=>{const st=[...w.parentElement.querySelectorAll(".wfs li")],it=[...w.querySelectorAll("[data-k]")],cn=[...w.querySelectorAll(".xcn")],END=18;let k=0,t=null;
+const set=n=>{k=n;it.forEach(e=>e.classList.toggle("on",+e.dataset.k<=k));cn.forEach(e=>e.classList.toggle("on",k>=+e.dataset.a&&k<+e.dataset.a+2));const s=k<5?0:k<9?1:2;st.forEach((e,i)=>{e.classList.toggle("on",i===s);e.classList.toggle("dn",i<s)})};
+if(rm){set(14);cn.forEach(e=>e.classList.remove("on"));st.forEach(e=>{e.classList.remove("dn");e.classList.add("on")});return}
+set(0);new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){if(!t)t=setInterval(()=>set(k>=END?0:k+1),700)}else{clearInterval(t);t=null}}),{threshold:.3}).observe(w)})})();</script>
 
 <section class="sec ap" id="company"><div class="w">
   <div class="ttl"><h2>会社概要</h2></div>

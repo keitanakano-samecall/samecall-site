@@ -102,3 +102,18 @@ footer .wm{color:#fff}footer .wm i{background:#fff}footer .wm i+i{background:#7D
 .xcn i{left:calc(50% - 4px);top:2px}
 @keyframes wfGo{0%{opacity:0;transform:none}15%{opacity:1}85%{opacity:1}100%{opacity:0;transform:translateY(16px)}}
 }
+
+.sol .ttl p{color:var(--text);line-height:1.8}
+@media(max-width:760px){.sol .ttl p br{display:none}}
+.xrb{background:var(--pale)}
+.xrb .ttl .bl{display:inline-flex;align-items:center;gap:10px;font:700 1.25rem var(--fp);color:var(--ink);letter-spacing:-.01em}
+.xrb .wfs li.dn::before{background:var(--ink)}
+.xar .xbd{background:var(--pale)}
+.xdoc{position:relative;border:1px solid #EDF0F3}
+.xdoc dl>div:last-child{border-bottom:0}
+.xdh{padding:10px 12px;border-bottom:1px solid #EDF0F3}.xdh small{display:block;font-size:.64rem;color:var(--muted)}.xdh b{font-size:.86rem}
+.xdoc dl{margin:0}
+.xdoc dl>div{display:grid;grid-template-columns:44px minmax(0,1fr);gap:8px;padding:8px 12px;border-bottom:1px solid #EDF0F3}
+.xdoc dt{font-size:.66rem;font-weight:700;color:var(--blue)}.xdoc dd{margin:0}.xdoc dd small{display:block;font-size:.66rem;color:var(--muted)}
+.xok{position:absolute;top:10px;right:10px;font-size:.62rem;font-weight:700;padding:3px 8px;background:var(--ink);color:#fff}
+.rbl{margin-top:24px}
