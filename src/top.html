@@ -108,6 +108,12 @@ const set=n=>{k=n;it.forEach(e=>e.classList.toggle("on",+e.dataset.k<=k));cn.for
 if(rm){set(14);cn.forEach(e=>e.classList.remove("on"));st.forEach(e=>{e.classList.remove("dn");e.classList.add("on")});return}
 set(0);new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){if(!t)t=setInterval(()=>set(k>=END?0:k+1),700)}else{clearInterval(t);t=null}}),{threshold:.3}).observe(w)})})();</script>
 
+<section class="sec" id="news"><div class="w">
+  <div class="ttl"><p class="ey">NEWS</p><h2>お知らせ</h2></div>
+  {{NEWS}}
+  <div class="rbl"><a class="btn dk" href="/news">お知らせ一覧 →</a></div>
+</div></section>
+
 <section id="company" aria-labelledby="co-h">
 <div class="msn" id="mission"><div class="w">
   <div class="ttl"><p class="ey">COMPANY</p><h2 id="co-h">会社概要</h2></div>

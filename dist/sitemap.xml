@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://samecall.ai/</loc></url>
+<url><loc>https://samecall.ai/news</loc></url>
+<url><loc>https://samecall.ai/careers</loc></url>
 <url><loc>https://samecall.ai/contact</loc></url>
 <url><loc>https://samecall.ai/privacy</loc></url>
 </urlset>

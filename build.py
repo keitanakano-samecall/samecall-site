@@ -37,16 +37,16 @@ header = f'''<header class="hd" id="top"><div class="w">
       <li><a href="{E(cfg["service_url"])}/samecall" style="--d:var(--blue)"><b>組織判断基盤 Samecall</b><small>人とAIの判断基準を、一つにそろえる</small></a></li>
       <li><a href="{E(cfg["service_url"])}/spot" style="--d:var(--ink)"><b>引き継ぎ支援</b><small>前任者1名分から、最短5営業日でお渡し</small></a></li>
     </ul></div></div>
-    <a href="/#company">会社概要</a>
+    <a href="/#company">会社概要</a><a href="/news">お知らせ</a><a href="/careers">採用</a>
   </nav>
-  <div class="acts"><a class="btn sm" href="/contact">お問い合わせ</a></div>
+  <div class="acts"><a class="btn sm ol dl" href="{E(cfg["service_url"])}/contact?type=doc">資料請求</a><a class="btn sm" href="/contact">お問い合わせ</a></div>
 </div></header>'''
 footer = f'''<footer><div class="w">
   <div class="fg">
     <div><a class="logo" href="/" aria-label="Samecall トップ">{WM}</a><p class="ftag">仕事は、AIで終わらせる。</p></div>
-    <div><h4>会社</h4><ul><li><a href="/#solution">ソリューション</a></li><li><a href="/#company">会社概要</a></li><li><a href="/#mission">ミッション・ビジョン</a></li></ul></div>
+    <div><h4>会社</h4><ul><li><a href="/#solution">ソリューション</a></li><li><a href="/#company">会社概要</a></li><li><a href="/#mission">ミッション・ビジョン</a></li><li><a href="/news">お知らせ</a></li><li><a href="/careers">採用</a></li></ul></div>
     <div><h4>ソリューション</h4><ul><li><a href="{E(cfg["service_url"])}/samecall">組織判断基盤 Samecall</a></li><li><a href="{E(cfg["service_url"])}/spot">引き継ぎ支援</a></li></ul></div>
-    <div><h4>お問い合わせ</h4><ul><li><a href="/contact">お問い合わせ</a></li><li><a href="/privacy">個人情報の取り扱い</a></li></ul></div>
+    <div><h4>お問い合わせ</h4><ul><li><a href="{E(cfg["service_url"])}/contact?type=doc">資料請求</a></li><li><a href="/contact">お問い合わせ</a></li><li><a href="/privacy">個人情報の取り扱い</a></li></ul></div>
   </div>
   <div class="fb"><small>© 2026 Samecall</small></div>
 </div></footer>'''
@@ -148,6 +148,10 @@ CONTACT_JS = '''<script>
   const T = {service: "サービスについて", media: "取材・提携", recruit: "採用"};
   const t = T[new URLSearchParams(location.search).get("type")];
   if (t) f.querySelector(`input[value="${t}"]`).checked = true;
+  const rq = f.querySelector('label[for=company] span');
+  const sync = () => { const k = f.querySelector('input[name=kind]:checked'); const r = k && k.value === "採用";
+    rq.textContent = r ? "任意" : "必須"; rq.className = r ? "op" : "rq"; };
+  f.querySelectorAll('input[name=kind]').forEach(el => el.addEventListener("change", sync)); sync();
   const err = (el, text) => {
     const box = el.closest("fieldset,div,label"); let e = box.querySelector(".err");
     if (!text) { if (e) e.remove(); el.removeAttribute("aria-invalid"); return; }
@@ -159,7 +163,7 @@ CONTACT_JS = '''<script>
     const kind = f.querySelector('input[name=kind]:checked');
     const checks = [
       [f.querySelector('input[name=kind]'), kind ? "" : "ご用件を選んでください"],
-      [f.company, f.company.value.trim() ? "" : "会社名を入力してください"],
+      [f.company, (f.company.value.trim() || (kind && kind.value === "採用")) ? "" : "会社名を入力してください"],
       [f.name, f.name.value.trim() ? "" : "お名前を入力してください"],
       [f.email, /^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(f.email.value.trim()) ? "" : "メールアドレスを正しく入力してください"],
       [f.querySelector("#agree"), f.querySelector("#agree").checked ? "" : "同意が必要です"],
@@ -210,6 +214,47 @@ PRIVACY = f'''<div class="card doc">
 <p>本方針は、必要に応じて改定することがあります。改定後の内容は本ページに掲載した時点から効力を持ちます。</p>
 </div>'''
 
+NEWS = json.load(open(os.path.join(R, "src", "news.json")))
+fd = lambda d: d.replace("-", ".")
+def news_items(items):
+    out = []
+    for n in items:
+        t = E(n["title"])
+        if n.get("url"):
+            t = f'<a href="{E(n["url"])}">{t}</a>'
+        out.append(f'<li><time datetime="{E(n["date"])}">{fd(n["date"])}</time><span class="nc">{E(n["cat"])}</span><p>{t}</p></li>')
+    return '<ul class="nl">' + "".join(out) + "</ul>"
+NEWS_PAGE = f'''<h1>お知らせ</h1>
+<p class="lead">Samecallからのお知らせです。</p>
+<div class="card">{news_items(NEWS)}</div>'''
+CAREERS = '''<h1>採用</h1>
+<p class="lead">人とAIの役割分担を、いつも最適に。そのための仕組みを、一緒につくる仲間を探しています。</p>
+<div class="card cr">
+<h2>いまのSamecall</h2>
+<p>創業準備中（2027年設立予定）のスタートアップです。人とAIの判断基準をそろえる<a href="/service/samecall">組織判断基盤「Samecall」</a>と、急ぎの<a href="/service/spot">引き継ぎ支援</a>を手がけています。</p>
+<h2>こんな方とお話ししたい</h2>
+<ul>
+<li>現場の判断や暗黙知が、人やAIのあいだで食い違う問題に関心がある方</li>
+<li>立ち上げ期のプロダクトと事業を、手を動かしてつくりたい方</li>
+<li>エンジニア・デザイナー・事業開発など、職種は問いません</li>
+</ul>
+<h2>募集の状況</h2>
+<p>現在、決まった求人の掲載はありません。まずはカジュアル面談で、お互いのことをお話ししましょう。応募の前提はありません。</p>
+<div class="crb"><a class="btn" href="/contact?type=recruit">カジュアル面談を申し込む</a><a class="btn ol" href="/#mission">ミッションを見る</a></div>
+</div>'''
+SUB_CSS = SUB_CSS.replace("</style>", """.nl{list-style:none;margin:0;padding:0}
+.nl li{display:grid;grid-template-columns:7em 6em minmax(0,1fr);gap:8px 16px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--line)}
+.nl li:first-child{padding-top:0}.nl li:last-child{border-bottom:0;padding-bottom:0}
+.nl time{font:600 .9rem var(--fp);color:var(--muted)}
+.nl .nc{justify-self:start;font-size:.75rem;font-weight:700;padding:2px 10px;border:1px solid var(--line);color:var(--text)}
+.nl p{margin:0;color:var(--ink);font-weight:700}.nl a{color:var(--ink)}.nl a:hover{color:var(--blue)}
+@media(max-width:560px){.nl li{grid-template-columns:auto minmax(0,1fr)}.nl p{grid-column:1/-1}}
+.cr h2{font-size:1.2rem;margin:36px 0 10px}.cr h2:first-child{margin-top:0}
+.cr p{margin:0 0 8px}.cr ul{margin:0;padding-left:1.3em;display:grid;gap:6px}
+.cr a:not(.btn){color:var(--blue);font-weight:700}
+.crb{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+</style>""")
+
 NOTFOUND = '''<div class="card done"><h1>ページが見つかりません</h1><p>URLが変更されたか、削除された可能性があります。</p><a class="btn" href="/">トップへ</a></div>'''
 
 # ---------- トップ ----------
@@ -225,7 +270,7 @@ TOP = f'''<!DOCTYPE html>
 <body>
 {header}
 <main>
-{rd("top.html").replace("{{SERVICE_URL}}", E(cfg["service_url"])).replace("{{MARK}}", MARK(30)).replace("{{COMPANY}}", E(cfg["company"])).replace("{{REP}}", E(cfg["representative"]))}
+{rd("top.html").replace("{{SERVICE_URL}}", E(cfg["service_url"])).replace("{{MARK}}", MARK(30)).replace("{{COMPANY}}", E(cfg["company"])).replace("{{REP}}", E(cfg["representative"])).replace("{{NEWS}}", news_items(NEWS[:3]))}
 </main>
 {footer}
 {rd("theme.js.html")}</body>
@@ -239,11 +284,13 @@ os.makedirs(D)
 w = lambda name, text: open(os.path.join(D, name), "w").write(text)
 w("index.html", TOP)
 w("contact.html", subpage("お問い合わせ｜Samecall", "Samecallへのお問い合わせはこちらから。", "/contact", CONTACT, script=CONTACT_JS))
+w("news.html", subpage("お知らせ｜Samecall", "Samecallからのお知らせ。", "/news", NEWS_PAGE))
+w("careers.html", subpage("採用｜Samecall", "Samecallの採用情報。カジュアル面談を受け付けています。", "/careers", CAREERS))
 w("privacy.html", subpage("個人情報の取り扱い｜Samecall", "Samecallの個人情報の取り扱いについて。", "/privacy", PRIVACY))
 w("404.html", subpage("ページが見つかりません｜Samecall", "", "/404", NOTFOUND, noindex=True))
 w("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
 w("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-  + "".join(f"<url><loc>{BASE}{p}</loc></url>\n" for p in ["/", "/contact", "/privacy"]) + "</urlset>\n")
+  + "".join(f"<url><loc>{BASE}{p}</loc></url>\n" for p in ["/", "/news", "/careers", "/contact", "/privacy"]) + "</urlset>\n")
 w("_headers", "/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: DENY\n"
   "  Strict-Transport-Security: max-age=31536000\n  Permissions-Policy: camera=(), microphone=(), geolocation=()\n")
 for f in os.listdir(os.path.join(R, "assets")):
