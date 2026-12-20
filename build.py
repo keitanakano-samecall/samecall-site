@@ -29,7 +29,7 @@ MARK = lambda w, cid="rbm": f'<svg width="{w}" height="{w}" viewBox="0 0 64 64" 
 # Samecall の文字ロゴ（ll を2本のバトンに）
 WM = '<span class="wm" role="img" aria-label="Samecall"><span aria-hidden="true">Sameca</span><i aria-hidden="true"></i><i aria-hidden="true"></i></span>'
 fonts = rd("fonts.html")
-style = "<style>\n" + rd("base.css") + rd("theme.css") + rd("corp.css") + "</style>"
+style = "<style>\n" + rd("base.css") + rd("theme.css") + rd("corp.css") + rd("palette.css") + "</style>"
 header = f'''<header class="hd" id="top"><div class="w">
   <a class="logo" href="/" aria-label="Samecall トップ">{WM}</a>
   <nav class="cnav" aria-label="メイン"><a href="/#mission">ミッション</a><a href="/#business">事業</a><a href="/#company">会社概要</a></nav>
