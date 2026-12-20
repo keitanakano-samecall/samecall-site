@@ -120,7 +120,10 @@ footer .wm{color:#fff}
 .pns{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
 .pns li{background:#fff;border:1px solid var(--line);border-top:3px solid var(--ink);padding:24px 22px 26px;display:flex;flex-direction:column;gap:16px}
 .pns svg{flex:none;width:32px;height:32px;color:var(--blue)}
-.pns p{margin:0;font-weight:700;color:var(--ink);line-height:1.7;font-size:1rem}
+.pns p{margin:0;color:var(--text);line-height:1.7;font-size:.95rem}
+.pns li>b{display:block;padding-top:12px;border-top:1px solid var(--line);color:var(--ink);font-size:1.02rem;line-height:1.6}
+.pns li>b::before{content:"→ ";color:var(--blue)}
 .pn{background:var(--pale)}
 @media(max-width:1000px){.pns{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:520px){.pns{grid-template-columns:minmax(0,1fr)}.pns li{flex-direction:row;align-items:center;padding:18px}}
+@media(max-width:520px){.pns{grid-template-columns:minmax(0,1fr)}.pns li{padding:18px;gap:10px}}
+.xjc.xng{border-left-color:#B42318}.xjc.xng>b{color:#B42318}
