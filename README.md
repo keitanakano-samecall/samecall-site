@@ -6,3 +6,4 @@
 - お知らせは `src/news.json` に1件ずつ追加（新しいものを先頭に）。トップには最新3件、`/news` に全件が出る
 - 公開は Cloudflare Workers（設定は `wrangler.jsonc`。main に push すると自動で公開）
 - お問い合わせフォームの受け口は Rolebaton サイトと共通（rolebaton-site の `form/apps-script.gs`）
+- 上のメニュー（メガメニュー）は `src/nav.html` / `nav.css` / `nav.js.html`。サービスページ（rolebaton-site の `src/corp-nav.*`）と同じ内容なので、直すときは両方そろえる
