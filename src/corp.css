@@ -129,3 +129,18 @@ footer .wm{color:#fff}
 .xjc.xng{border-left-color:#B42318}.xjc.xng>b{color:#B42318}
 
 .ftag{margin:14px 0 0;color:#fff;font-size:.95rem;font-weight:700;letter-spacing:.04em}
+
+/* 構成：ソリューション配下に2つ、会社概要配下にビジョン・ミッション */
+html{scroll-padding-top:80px}
+.ttl.sub{margin-bottom:clamp(28px,4vw,40px);border-top:0;padding-top:0;gap:10px}
+.ttl.sub .ey{display:inline-flex;align-items:center;gap:10px}.ttl.sub .ey::before{content:"";width:24px;height:2px;background:var(--blue)}
+.ttl h3{font-size:clamp(1.5rem,2.8vw,2.1rem);letter-spacing:.02em;margin:0}
+.sls{list-style:none;margin:0 0 clamp(72px,9vw,112px);padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.sls a{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;padding:22px 24px;border:1px solid var(--line);border-top:3px solid var(--ink);background:#fff;text-decoration:none;color:var(--ink);transition:border-color .2s,box-shadow .2s}
+.sls a:hover{border-top-color:var(--blue);box-shadow:var(--sh)}
+.sls .no{grid-row:span 2;font:600 .85rem/1.9 var(--fp);letter-spacing:.08em;color:var(--blue)}
+.sls b{font-size:1.12rem}
+.sls small{color:var(--muted);font-size:.86rem}
+@media(max-width:640px){.sls{grid-template-columns:minmax(0,1fr)}}
+.msn .ttl .ey{color:#9FCBF2;font-size:.78rem;line-height:1.5}.msn .ttl h2{color:#fff;font-size:clamp(1.8rem,3.4vw,2.7rem);margin:0}
+.msn .ttl{margin-bottom:clamp(44px,6vw,72px);border-top-color:rgba(255,255,255,.5)}

@@ -32,14 +32,20 @@ fonts = rd("fonts.html")
 style = "<style>\n" + rd("base.css") + rd("theme.css") + rd("corp.css") + rd("palette.css") + "</style>"
 header = f'''<header class="hd" id="top"><div class="w">
   <a class="logo" href="/" aria-label="Samecall トップ">{WM}</a>
-  <nav class="cnav" aria-label="メイン"><a href="/#solution">ソリューション</a><a href="/#handover">引き継ぎ支援</a><a href="/#mission">ミッション</a><a href="/#company">会社概要</a></nav>
+  <nav class="cnav" aria-label="メイン">
+    <div class="dd"><a href="/#solution">ソリューション</a><div class="menu"><ul>
+      <li><a href="{E(cfg["service_url"])}/samecall" style="--d:var(--blue)"><b>組織判断基盤 Samecall</b><small>人とAIの判断基準を、一つにそろえる</small></a></li>
+      <li><a href="{E(cfg["service_url"])}/spot" style="--d:var(--ink)"><b>引き継ぎ支援</b><small>前任者1名分から、最短5営業日でお渡し</small></a></li>
+    </ul></div></div>
+    <a href="/#company">会社概要</a>
+  </nav>
   <div class="acts"><a class="btn sm" href="/contact">お問い合わせ</a></div>
 </div></header>'''
 footer = f'''<footer><div class="w">
   <div class="fg">
     <div><a class="logo" href="/" aria-label="Samecall トップ">{WM}</a><p class="ftag">仕事は、AIで終わらせる。</p></div>
-    <div><h4>会社</h4><ul><li><a href="/#solution">ソリューション</a></li><li><a href="/#mission">ミッション</a></li><li><a href="/#company">会社概要</a></li></ul></div>
-    <div><h4>サービス</h4><ul><li><a href="{E(cfg["service_url"])}">サービス紹介</a></li><li><a href="{E(cfg["service_url"])}/spot">引き継ぎ支援</a></li></ul></div>
+    <div><h4>会社</h4><ul><li><a href="/#solution">ソリューション</a></li><li><a href="/#company">会社概要</a></li><li><a href="/#mission">ミッション・ビジョン</a></li></ul></div>
+    <div><h4>ソリューション</h4><ul><li><a href="{E(cfg["service_url"])}/samecall">組織判断基盤 Samecall</a></li><li><a href="{E(cfg["service_url"])}/spot">引き継ぎ支援</a></li></ul></div>
     <div><h4>お問い合わせ</h4><ul><li><a href="/contact">お問い合わせ</a></li><li><a href="/privacy">個人情報の取り扱い</a></li></ul></div>
   </div>
   <div class="fb"><small>© 2026 Samecall</small></div>
