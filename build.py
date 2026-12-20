@@ -24,18 +24,21 @@ def head_meta(title, desc, path):
     return m
 
 
-MARK = lambda w, a="#032D60", b="#0176D3": f'<svg width="{w}" height="{w}" viewBox="0 0 64 64" aria-hidden="true"><g transform="rotate(-35 32 32)"><rect x="6" y="15" width="52" height="14" rx="7" fill="{a}"/><rect x="6" y="35" width="52" height="14" rx="7" fill="{b}"/></g></svg>'
+# Rolebaton のロゴ（3色）
+MARK = lambda w, cid="rbm": f'<svg width="{w}" height="{w}" viewBox="0 0 64 64" aria-hidden="true"><defs><clipPath id="{cid}"><rect x="4" y="17" width="38" height="20" rx="10"/></clipPath></defs><g transform="rotate(-30 32 32)"><rect x="4" y="17" width="38" height="20" rx="10" fill="#14213D"/><rect x="22" y="27" width="38" height="20" rx="10" fill="#1F5EFF"/><g clip-path="url(#{cid})"><rect x="22" y="27" width="38" height="20" rx="10" fill="#F0A030"/></g></g></svg>'
+# SameCall の文字ロゴ（ll を2本のバトンに）
+WM = '<span class="wm" role="img" aria-label="SameCall"><span aria-hidden="true">SameCa</span><i aria-hidden="true"></i><i aria-hidden="true"></i></span>'
 fonts = rd("fonts.html")
-style = "<style>\n" + rd("base.css") + rd("corp.css") + rd("theme.css") + "</style>"
+style = "<style>\n" + rd("base.css") + rd("theme.css") + rd("corp.css") + "</style>"
 header = f'''<header class="hd" id="top"><div class="w">
-  <a class="logo" href="/">{MARK(28)}SameCall</a>
-  <nav class="cnav" aria-label="メイン"><a href="/#business">事業</a><a href="/#company">会社概要</a></nav>
+  <a class="logo" href="/" aria-label="SameCall トップ">{WM}</a>
+  <nav class="cnav" aria-label="メイン"><a href="/#mission">ミッション</a><a href="/#business">事業</a><a href="/#company">会社概要</a></nav>
   <div class="acts"><a class="btn sm" href="/contact">お問い合わせ</a></div>
 </div></header>'''
 footer = f'''<footer><div class="w">
   <div class="fg">
-    <div><a class="logo" href="/">{MARK(26, "#fff", "#7DBEF5")}SameCall</a></div>
-    <div><h4>会社</h4><ul><li><a href="/#business">事業</a></li><li><a href="/#company">会社概要</a></li></ul></div>
+    <div><a class="logo" href="/" aria-label="SameCall トップ">{WM}</a></div>
+    <div><h4>会社</h4><ul><li><a href="/#mission">ミッション</a></li><li><a href="/#business">事業</a></li><li><a href="/#company">会社概要</a></li></ul></div>
     <div><h4>サービス</h4><ul><li><a href="{E(cfg["service_url"])}">Rolebaton</a></li></ul></div>
     <div><h4>お問い合わせ</h4><ul><li><a href="/contact">お問い合わせ</a></li><li><a href="/privacy">個人情報の取り扱い</a></li></ul></div>
   </div>

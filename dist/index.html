@@ -498,13 +498,6 @@ footer .sns .sm.nt img{display:block;height:13px;width:auto}
 .tl{display:grid;gap:22px;max-width:900px;margin:0 auto;justify-items:center;text-align:center}
 .tl small{display:block;font-weight:700;color:var(--navy);margin-bottom:10px}
 .tl .lgs span{padding:10px 18px}
-/* 会社サイト用 */
-.biz{display:grid;gap:12px;max-width:860px;margin:0 auto;padding:clamp(28px,4vw,44px);background:var(--white);border-radius:24px;box-shadow:var(--sh);text-decoration:none;color:var(--text);transition:transform .2s,box-shadow .2s}
-.biz:hover{transform:translateY(-2px);box-shadow:0 4px 8px rgba(3,45,96,.08),0 18px 40px rgba(3,45,96,.16)}
-.biz .bl{display:inline-flex;align-items:center;gap:10px;font:700 1.5rem var(--fp);color:var(--navy);letter-spacing:-.01em}
-.biz b{font-size:clamp(1.15rem,2vw,1.4rem);color:var(--navy)}
-.biz .go{justify-self:start;margin-top:6px;font-weight:700;color:var(--blue)}
-.biz .go::after{content:" →"}
 /* theme: swiss grid + motion */
 :root{--fp:"Inter Tight","Noto Sans JP",sans-serif;--ink:#111;--pale:#F2F4F7;--sh:none}
 body{letter-spacing:.02em}
@@ -561,12 +554,61 @@ h1,h2,h3{color:#111;letter-spacing:-.01em}
 .cpg .card{border-radius:2px;box-shadow:none;border:1px solid #D5D9E0}
 .cpg .chs label{border-radius:2px}
 .cpg .fm input[type],.cpg .fm textarea{border-radius:2px}
+/* 会社サイト用 */
+.wm{display:inline-flex;align-items:baseline;font:700 1.35rem/1 var(--fp);letter-spacing:-.025em;color:var(--navy)}
+.wm i{display:inline-block;width:.16em;height:.74em;border-radius:.08em;background:var(--navy);transform:skewX(-14deg);margin-left:.07em}
+.wm i+i{background:var(--blue);margin-left:.08em}
+footer .wm{color:#fff}footer .wm i{background:#fff}footer .wm i+i{background:#7DBEF5}
+.msn{background:#032D60;color:#fff;padding-block:clamp(72px,9vw,112px)}
+.msn .w{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:24px}
+.msn .en{font-family:var(--fp);font-weight:600;font-size:.85rem;letter-spacing:.16em;color:#9FCBF2}
+.msn h2{color:#fff;font-size:clamp(2rem,4.4vw,3.5rem);letter-spacing:-.02em;margin-bottom:28px}
+.msn p:not(.en){max-width:45em;font-size:1.06rem;line-height:2;color:rgba(255,255,255,.86)}
+@media(max-width:760px){.msn .w{grid-template-columns:minmax(0,1fr)}}
+.biz2{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);border:1px solid #D5D9E0}
+.bt2{padding:clamp(28px,4vw,48px);display:flex;flex-direction:column;gap:18px}
+.bt2 .bl{display:inline-flex;align-items:center;gap:10px;font:700 1.6rem var(--fp);color:var(--navy);letter-spacing:-.01em}
+.bt2 h3{font-size:clamp(1.4rem,2.4vw,1.75rem);line-height:1.45}
+.bt2 p{font-size:.95rem}
+.f3{list-style:none;margin:0;padding:0;border-top:1px solid #E3E6EB}
+.f3 li{display:flex;gap:16px;padding:13px 0;border-bottom:1px solid #E3E6EB;font-weight:700;color:#111}
+.f3 span{font-family:var(--fp);color:var(--blue);width:14px}
+.btn.dk{align-self:flex-start;background:#111;border-color:#111}.btn.dk:hover{background:var(--blue);border-color:var(--blue)}
+.bv{background:#F2F4F7;padding:clamp(18px,3vw,40px);display:flex;align-items:flex-start}
+.md{display:block;max-width:none;margin:0;gap:0;width:100%;background:#fff;border:1px solid #D5D9E0;font-size:.8rem;line-height:1.55}
+.md .mb{display:flex;align-items:center;gap:6px;padding:10px 16px;background:var(--navy);color:#fff;font-weight:700;font-size:.75rem}
+.md .mb i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.35)}.md .mb span{margin-left:8px}
+.md .mh{display:flex;align-items:center;gap:12px;padding:16px 18px 6px}
+.md .oi{display:grid;place-items:center;width:32px;height:32px;background:var(--blue);color:#fff;font-weight:700}
+.md .mh small{display:block;font-size:.68rem;color:var(--muted)}.md .mh b{font-size:1rem;color:var(--navy)}
+.md .pdf{margin-left:auto;padding:4px 10px;border:1px solid #C9D3DF;color:var(--blue);font-size:.7rem;font-weight:700}
+.md .mm{display:flex;flex-wrap:wrap;gap:4px 22px;padding:2px 18px 14px;font-size:.75rem}
+.md .mm em{font-style:normal;color:var(--muted);margin-right:6px}
+.md h4{margin:0;padding:12px 18px 4px;border-top:1px solid #E3E6EB;font-size:.75rem;color:var(--navy)}
+.md table{width:100%;border-collapse:collapse}
+.md th{text-align:left;font-weight:500;color:var(--muted);font-size:.68rem;padding:6px 18px;border-bottom:1px solid #E3E6EB}
+.md td{padding:8px 18px;border-bottom:1px solid #E3E6EB;color:#111;vertical-align:top}
+.md tr:last-child td{border-bottom:0}
+.md th+th,.md td+td{padding-left:0}
+.md .j td:first-child{white-space:nowrap}
+.md .ng{color:#C2410C;font-weight:700}.md .ng span{padding:2px 6px;margin-left:-6px;animation:thFlag 4s ease-in-out infinite}
+.md tr+tr .ng span{animation-delay:.6s}
+.md .ok{color:var(--green);font-weight:700}
+@media(max-width:900px){.biz2{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.md .j td:first-child{white-space:normal}}
+.co{max-width:none;border-radius:0;box-shadow:none;border:0;border-top:1px solid #D5D9E0;padding:0;background:transparent;grid-template-columns:200px minmax(0,1fr)}
+.co dt{color:#111}
+@media(max-width:560px){.co{grid-template-columns:minmax(0,1fr)}.co dt{border-bottom:0;padding-bottom:0}.co dd{padding-top:4px}}
+.cta .w{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:24px;text-align:left}
+.cta h2{margin:0}
+.pop{grid-template-columns:minmax(0,1fr);border:1px solid #111;border-top:4px solid var(--blue)}
+.pop .btn{justify-self:start;grid-column:auto}
 </style>
 </head>
 <body>
 <header class="hd" id="top"><div class="w">
-  <a class="logo" href="/"><svg width="28" height="28" viewBox="0 0 64 64" aria-hidden="true"><g transform="rotate(-35 32 32)"><rect x="6" y="15" width="52" height="14" rx="7" fill="#032D60"/><rect x="6" y="35" width="52" height="14" rx="7" fill="#0176D3"/></g></svg>SameCall</a>
-  <nav class="cnav" aria-label="メイン"><a href="/#business">事業</a><a href="/#company">会社概要</a></nav>
+  <a class="logo" href="/" aria-label="SameCall トップ"><span class="wm" role="img" aria-label="SameCall"><span aria-hidden="true">SameCa</span><i aria-hidden="true"></i><i aria-hidden="true"></i></span></a>
+  <nav class="cnav" aria-label="メイン"><a href="/#mission">ミッション</a><a href="/#business">事業</a><a href="/#company">会社概要</a></nav>
   <div class="acts"><a class="btn sm" href="/contact">お問い合わせ</a></div>
 </div></header>
 <main>
@@ -577,33 +619,52 @@ h1,h2,h3{color:#111;letter-spacing:-.01em}
       <p class="ld">SameCallは、組織の判断を記録し、人もAIも同じ基準で動けるチームをつくる会社です。</p>
       <div class="btns"><a class="btn" href="#business">事業を見る</a><a class="btn ol" href="/contact">お問い合わせ</a></div>
     </div>
-    <div class="bt" aria-hidden="true"><svg viewBox="0 0 600 600">
-        <defs>
-          <linearGradient id="cgA" x1="0" x2="1"><stop offset="0" stop-color="#14213D"/><stop offset="1" stop-color="#032D60"/></linearGradient>
-          <linearGradient id="cgB" x1="0" x2="1"><stop offset="0" stop-color="#1F5EFF"/><stop offset="1" stop-color="#0176D3"/></linearGradient>
-          <filter id="cgl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="30"/></filter>
-        </defs>
-        <circle cx="300" cy="300" r="270" fill="#fff" opacity=".55"/>
-        <circle class="ring" cx="300" cy="300" r="270"/>
-        <circle class="ring d" cx="300" cy="300" r="215"/>
-        <circle class="ring" cx="300" cy="300" r="160"/>
-        <g transform="rotate(-35 300 300)">
-          <rect x="80" y="250" width="440" height="150" rx="75" fill="#1B96FF" opacity=".25" filter="url(#cgl)"/>
-          <rect x="90" y="190" width="420" height="96" rx="48" fill="url(#cgA)"/>
-          <rect x="90" y="314" width="420" height="96" rx="48" fill="url(#cgB)"/>
-        </g>
-      </svg></div>
   </div>
 </section>
 
+<section class="msn" id="mission"><div class="w">
+  <p class="en">MISSION</p>
+  <div>
+    <h2>判断を、人から組織の資産に。</h2>
+    <p>担当が替わるたびに、顧客との約束や判断の理由が失われていく。AIに任せようにも、任せる基準が決まっていない。SameCallは、日々の判断を理由と決めた人つきで記録し、誰が担当しても、AIが動いても、同じ答えが返る組織をつくります。</p>
+  </div>
+</div></section>
+
 <section class="sec" id="business"><div class="w">
   <div class="ttl"><h2>事業</h2></div>
-  <a class="biz" href="https://rolebaton.com">
-    <span class="bl"><svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><g transform="rotate(-35 32 32)"><rect x="6" y="15" width="52" height="14" rx="7" fill="#032D60"/><rect x="6" y="35" width="52" height="14" rx="7" fill="#0176D3"/></g></svg>Rolebaton</span>
-    <b>判断がそろうと、チームは強くなる。</b>
-    <p>顧客との約束や日々の判断を、理由と決めた人つきで記録するサービスです。担当替えの引き継ぎと、AIに任せる基準づくりを支えます。</p>
-    <span class="go">サービスサイトへ</span>
-  </a>
+  <div class="biz2">
+    <div class="bt2">
+      <span class="bl"><svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><defs><clipPath id="rbm"><rect x="4" y="17" width="38" height="20" rx="10"/></clipPath></defs><g transform="rotate(-30 32 32)"><rect x="4" y="17" width="38" height="20" rx="10" fill="#14213D"/><rect x="22" y="27" width="38" height="20" rx="10" fill="#1F5EFF"/><g clip-path="url(#rbm)"><rect x="22" y="27" width="38" height="20" rx="10" fill="#F0A030"/></g></g></svg>Rolebaton</span>
+      <h3>判断がそろうと、<br>チームは強くなる。</h3>
+      <p>顧客との約束や日々の判断を、理由と決めた人つきで記録するサービスです。担当替えの引き継ぎと、AIに任せる基準づくりを支えます。</p>
+      <ol class="f3"><li><span>1</span>顧客ごとに引き継ぐ</li><li><span>2</span>判断の基準をそろえる</li><li><span>3</span>AIに任せる</li></ol>
+      <a class="btn dk" href="https://rolebaton.com">サービスサイトへ →</a>
+    </div>
+    <div class="bv" aria-hidden="true">
+      <div class="md">
+        <div class="mb"><i></i><i></i><i></i><span>Rolebaton ・ 顧客の引き継ぎ書</span></div>
+        <div class="mh"><span class="oi">顧</span><div><small>顧客の引き継ぎ書</small><b>学校法人B学園</b></div><span class="pdf">PDF出力</span></div>
+        <p class="mm"><span><em>契約</em>年額 960万円</span><span><em>前任</em>山本 健</span><span><em>後任</em>中村 さくら</span></p>
+        <h4>約束</h4>
+        <table><thead><tr><th>約束</th><th>決めた人</th><th>引き継ぎ書</th></tr></thead><tbody>
+          <tr><td>更新時の値引き5%</td><td>営業部長</td><td class="ng"><span>記載なし</span></td></tr>
+          <tr><td>月次レポートを毎月5日に送る</td><td>事務局長</td><td class="ng"><span>記載なし</span></td></tr>
+          <tr><td>障害時は30分以内に電話</td><td>高橋</td><td class="ok">記載あり</td></tr>
+        </tbody></table>
+        <h4>判断</h4>
+        <table class="j"><tbody>
+          <tr><td>見積もりの値引き</td><td>年額の5%までは担当、超える場合は高橋が承認</td></tr>
+          <tr><td>保護者へのお詫び文</td><td>障害で保護者に影響が出たら当社が文案を作り、学校が配信</td></tr>
+        </tbody></table>
+        <h4>関係者</h4>
+        <table><tbody>
+          <tr><td>青木 理事長</td><td>最終決裁</td><td>契約の可否</td></tr>
+          <tr><td>長谷川 事務局長</td><td>契約・予算の窓口</td><td>予算・更新条件</td></tr>
+          <tr><td>今井 情報システム室</td><td>システム管理者</td><td>設定変更・連携</td></tr>
+        </tbody></table>
+      </div>
+    </div>
+  </div>
 </div></section>
 
 <section class="sec ap" id="company"><div class="w">
@@ -621,12 +682,14 @@ h1,h2,h3{color:#111;letter-spacing:-.01em}
   <h2>お問い合わせ</h2>
   <div class="btns"><a class="btn" href="/contact">お問い合わせフォーム</a></div>
 </div></section>
+<aside class="pop" id="pop" aria-label="Rolebaton のご案内" hidden><button type="button" class="px" aria-label="閉じる">×</button><div><b>急ぎの引き継ぎは Rolebaton で</b><span>前任者1名分から、最短5営業日でお渡し</span></div><a class="btn sm" href="https://rolebaton.com/spot">サービスを見る →</a></aside>
+<script>(()=>{const p=document.getElementById("pop");let c=false;try{c=sessionStorage.getItem("scpop")==="1"}catch(e){}const s=()=>{if(!c&&scrollY>500)p.hidden=false};addEventListener("scroll",s,{passive:true});s();p.querySelector(".px").onclick=()=>{p.hidden=true;c=true;try{sessionStorage.setItem("scpop","1")}catch(e){}};})();</script>
 
 </main>
 <footer><div class="w">
   <div class="fg">
-    <div><a class="logo" href="/"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><g transform="rotate(-35 32 32)"><rect x="6" y="15" width="52" height="14" rx="7" fill="#fff"/><rect x="6" y="35" width="52" height="14" rx="7" fill="#7DBEF5"/></g></svg>SameCall</a></div>
-    <div><h4>会社</h4><ul><li><a href="/#business">事業</a></li><li><a href="/#company">会社概要</a></li></ul></div>
+    <div><a class="logo" href="/" aria-label="SameCall トップ"><span class="wm" role="img" aria-label="SameCall"><span aria-hidden="true">SameCa</span><i aria-hidden="true"></i><i aria-hidden="true"></i></span></a></div>
+    <div><h4>会社</h4><ul><li><a href="/#mission">ミッション</a></li><li><a href="/#business">事業</a></li><li><a href="/#company">会社概要</a></li></ul></div>
     <div><h4>サービス</h4><ul><li><a href="https://rolebaton.com">Rolebaton</a></li></ul></div>
     <div><h4>お問い合わせ</h4><ul><li><a href="/contact">お問い合わせ</a></li><li><a href="/privacy">個人情報の取り扱い</a></li></ul></div>
   </div>
