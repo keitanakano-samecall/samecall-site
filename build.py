@@ -262,7 +262,7 @@ TOP = f'''<!DOCTYPE html>
 <body>
 {header}
 <main>
-{rd("top.html").replace("{{SERVICE_URL}}", E(cfg["service_url"])).replace("{{MARK}}", MARK(30)).replace("{{COMPANY}}", E(cfg["company"])).replace("{{REP}}", E(cfg["representative"])).replace("{{NEWS}}", news_items(NEWS[:3]))}
+{rd("top.html").replace("{{HDOC}}", rd("hdoc.html").replace("{{HDX_TOP}}", "72px").replace("{{HDX_IMG}}", "/handover-doc.jpg")).replace("{{SERVICE_URL}}", E(cfg["service_url"])).replace("{{MARK}}", MARK(30)).replace("{{COMPANY}}", E(cfg["company"])).replace("{{REP}}", E(cfg["representative"])).replace("{{NEWS}}", news_items(NEWS[:3]))}
 </main>
 {footer}
 {rd("theme.js.html")}</body>
