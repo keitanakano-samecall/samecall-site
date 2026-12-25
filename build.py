@@ -36,7 +36,7 @@ header = (rd("nav.html").replace("{{G}}", "").replace("{{MODS}}", " st").replace
 footer = f'''<footer><div class="w">
   <div class="fg">
     <div><a class="logo" href="/" aria-label="Samecall トップ">{WM}</a><p class="ftag">人に残すのは、決めることだけ。</p></div>
-    <div><h4>会社</h4><ul><li><a href="/#solution">ソリューション</a></li><li><a href="/#company">会社概要</a></li><li><a href="/#mission">ミッション・ビジョン</a></li><li><a href="/news">お知らせ</a></li><li><a href="/careers">採用</a></li></ul></div>
+    <div><h4>会社</h4><ul><li><a href="/#solution">ソリューション</a></li><li><a href="/#company">会社概要</a></li><li><a href="/mission">ミッション・ビジョン</a></li><li><a href="/news">お知らせ</a></li><li><a href="/careers">採用</a></li></ul></div>
     <div><h4>ソリューション</h4><ul><li><a href="{E(cfg["service_url"])}/samecall">判断基準の管理</a></li><li><a href="{E(cfg["service_url"])}/spot">引き継ぎ支援</a></li></ul></div>
     <div><h4>お問い合わせ</h4><ul><li><a href="{E(cfg["service_url"])}/contact?type=doc">資料請求</a></li><li><a href="/contact">お問い合わせ</a></li><li><a href="/privacy">個人情報の取り扱い</a></li></ul></div>
   </div>
@@ -232,7 +232,7 @@ CAREERS = '''<h1>採用</h1>
 </ul>
 <h2>募集の状況</h2>
 <p>現在、決まった求人の掲載はありません。まずはカジュアル面談で、お互いのことをお話ししましょう。応募の前提はありません。</p>
-<div class="crb"><a class="btn" href="/contact?type=recruit">カジュアル面談を申し込む</a><a class="btn ol" href="/#mission">ミッションを見る</a></div>
+<div class="crb"><a class="btn" href="/contact?type=recruit">カジュアル面談を申し込む</a><a class="btn ol" href="/mission">ミッションを見る</a></div>
 </div>'''
 SUB_CSS = SUB_CSS.replace("</style>", """.nl{list-style:none;margin:0;padding:0}
 .nl li{display:grid;grid-template-columns:7em 6em minmax(0,1fr);gap:8px 16px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--line)}
@@ -255,7 +255,7 @@ TOP = f'''<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-{head_meta("Samecall｜誰が判断しても、同じ答えに。", "Samecallは、人とAIの共通の判断基準をリアルタイムで管理し、暗黙知の可視化と属人化の防止を実現します。", "/")}
+{head_meta("Samecall｜属人化のストレスを、組織から取り除く。", "Samecallは、判断を組織に残し、人もAIも迷わず動ける仕組みをつくります。判断基準の管理（SaaS）と引き継ぎ支援を提供しています。", "/")}
 {fonts}
 {style}
 </head>
@@ -269,12 +269,32 @@ TOP = f'''<!DOCTYPE html>
 </html>
 '''
 
+MISSION = f'''<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+{head_meta("ミッション・ビジョン｜Samecall", "Samecallのミッションは、AIと人、人と人の、業務の境界を最適にすること。ビジョンは、事業で起きる判断を起点に、役割と責任をデザインすることです。", "/mission")}
+{fonts}
+{style}
+</head>
+<body>
+{header}
+<main>
+{rd("mission.html")}
+</main>
+{footer}
+{rd("theme.js.html")}</body>
+</html>
+'''
+
 # ---------- 書き出し ----------
 D = os.path.join(R, "dist")
 shutil.rmtree(D, ignore_errors=True)
 os.makedirs(D)
 w = lambda name, text: open(os.path.join(D, name), "w").write(text)
 w("index.html", TOP)
+w("mission.html", MISSION)
 w("contact.html", subpage("お問い合わせ｜Samecall", "Samecallへのお問い合わせはこちらから。", "/contact", CONTACT, script=CONTACT_JS))
 w("news.html", subpage("お知らせ｜Samecall", "Samecallからのお知らせ。", "/news", NEWS_PAGE))
 w("careers.html", subpage("採用｜Samecall", "Samecallの採用情報。カジュアル面談を受け付けています。", "/careers", CAREERS))
@@ -282,7 +302,7 @@ w("privacy.html", subpage("個人情報の取り扱い｜Samecall", "Samecallの
 w("404.html", subpage("ページが見つかりません｜Samecall", "", "/404", NOTFOUND, noindex=True))
 w("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
 w("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-  + "".join(f"<url><loc>{BASE}{p}</loc></url>\n" for p in ["/", "/news", "/careers", "/contact", "/privacy"]) + "</urlset>\n")
+  + "".join(f"<url><loc>{BASE}{p}</loc></url>\n" for p in ["/", "/mission", "/news", "/careers", "/contact", "/privacy"]) + "</urlset>\n")
 w("_headers", "/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: DENY\n"
   "  Strict-Transport-Security: max-age=31536000\n  Permissions-Policy: camera=(), microphone=(), geolocation=()\n")
 for f in os.listdir(os.path.join(R, "assets")):
