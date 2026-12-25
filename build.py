@@ -213,7 +213,8 @@ def news_items(items):
     for n in items:
         t = E(n["title"])
         if n.get("url"):
-            t = f'<a href="{E(n["url"])}">{t}</a>'
+            ext = ' target="_blank" rel="noopener"' if n["url"].startswith("http") else ""
+            t = f'<a href="{E(n["url"])}"{ext}>{t}</a>'
         out.append(f'<li><time datetime="{E(n["date"])}">{fd(n["date"])}</time><span class="nc">{E(n["cat"])}</span><p>{t}</p></li>')
     return '<ul class="nl">' + "".join(out) + "</ul>"
 NEWS_PAGE = f'''<h1>お知らせ</h1>
