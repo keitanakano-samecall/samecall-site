@@ -15,7 +15,7 @@
   <h2 class="hd2 sol-h" id="sol-h"><span>SERVICE</span>事業内容</h2>
   <ul class="sls">
     <li><a href="{{SERVICE_URL}}/samecall"><span class="no">01</span><b>Samecall<span class="pn">判断ナレッジ管理</span></b><small>人とAIの答えを、一つの基準にそろえる</small></a></li>
-    <li><a href="{{SERVICE_URL}}/spot"><span class="no">02</span><b>tsugu<span class="pn">AI引き継ぎ</span></b><small>前任者1名分から、最短5営業日でお渡し</small></a></li>
+    <li><a href="{{SERVICE_URL}}/tsugu"><span class="no">02</span><b>tsugu<span class="pn">AI引き継ぎ</span></b><small>前任者1名分から、最短5営業日でお渡し</small></a></li>
   </ul>
   <div class="ttl sub"><p class="ey">SOLUTION 01</p><h3>Samecall<span class="pn">判断ナレッジ管理</span></h3><p>誰が・いつ・AIに何を答えさせたかを集め、食い違いを見つけて一つの基準に。<br>その基準で、AIも人も同じ答えを返します。</p></div>
   <ol class="wfs">
@@ -54,7 +54,7 @@
 <div class="sec sol xrb" id="handover"><div class="w">
   <div class="ttl sub"><p class="ey">SOLUTION 02</p><h3>tsugu<span class="pn">AI引き継ぎ</span></h3><p>急ぎの引き継ぎにも。<br>前任者のやり取りとコードから、人のつながりとシステムの依存を引き継ぎ書に。<br>前任者1名分から、最短5営業日でお渡しします。</p></div>
 {{HDOC}}
-  <div class="rbl"><a class="btn dk" href="{{SERVICE_URL}}/spot">tsuguを見る →</a></div>
+  <div class="rbl"><a class="btn dk" href="{{SERVICE_URL}}/tsugu">tsuguを見る →</a></div>
   <a class="svc-sn" href="{{SERVICE_URL}}/scenes"><span>USE CASES</span><b>活用シーンを見る</b><small>営業の条件回答・問い合わせ対応・AIエージェントの導入・担当替え</small><i></i></a>
 </div></div>
 </section>
@@ -87,5 +87,5 @@ set(0);new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){if(!t)t=
   </dl>
 </div></section>
 
-<aside class="pop" id="pop" aria-label="tsuguのご案内" hidden><button type="button" class="px" aria-label="閉じる">×</button><div><b>急ぎの引き継ぎ、承ります</b><span>前任者1名分から、最短5営業日でお渡し</span></div><a class="btn sm" href="{{SERVICE_URL}}/spot">サービスを見る →</a></aside>
+<aside class="pop" id="pop" aria-label="tsuguのご案内" hidden><button type="button" class="px" aria-label="閉じる">×</button><div><b>急ぎの引き継ぎ、承ります</b><span>前任者1名分から、最短5営業日でお渡し</span></div><a class="btn sm" href="{{SERVICE_URL}}/tsugu">サービスを見る →</a></aside>
 <script>(()=>{const p=document.getElementById("pop");let c=false;try{c=sessionStorage.getItem("scpop")==="1"}catch(e){}const s=()=>{if(!c&&scrollY>500)p.hidden=false};addEventListener("scroll",s,{passive:true});s();p.querySelector(".px").onclick=()=>{p.hidden=true;c=true;try{sessionStorage.setItem("scpop","1")}catch(e){}};})();</script>
