@@ -228,7 +228,7 @@ NEWS_PAGE = f'''<h1>お知らせ</h1>
 <p class="lead">Samecallからのお知らせです。</p>
 <div class="card">{news_items(NEWS)}</div>'''
 CAREERS = '''<h1>採用</h1>
-<p class="lead">人とAIの役割分担を、いつも最適に。そのための仕組みを、一緒につくる仲間を探しています。</p>
+<p class="lead">組織から、属人化のストレスを取り除く。そのための仕組みを、一緒につくる仲間を探しています。</p>
 <div class="card cr">
 <h2>いまのSamecall</h2>
 <p>創業準備中（2027年設立予定）のスタートアップです。人とAIの答えをそろえる<a href="/service/samecall">判断基準の管理（SaaS）</a>と、急ぎの<a href="/service/spot">引き継ぎ支援</a>を手がけています。</p>
