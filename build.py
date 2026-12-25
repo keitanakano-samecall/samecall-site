@@ -77,10 +77,47 @@ SUB_CSS = """<style>
 .doc ol,.doc ul{padding-left:1.4em;margin:0}
 .doc p{margin:0 0 8px}
 .doc .date{color:var(--muted);font-size:.9rem}
+/* 採用・お問い合わせ：トップと同じ見出しとカードでそろえる */
+.cpg.wd{background:#fff;padding-top:clamp(40px,6vw,80px)}
+.cpg.wd .w{max-width:1240px}
+.pgh{margin-bottom:clamp(36px,5vw,56px)}
+.cpg .pgh h1.hd2{margin:0;font-size:inherit}
+.pg2{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,5vw,80px);align-items:start}
+.pg-side{position:sticky;top:110px}
+.pg-cp{margin:0 0 16px;font-size:clamp(1.2rem,1.8vw,1.5rem);font-weight:600;line-height:1.7;color:var(--ink)}
+.pg-tx{margin:0 0 32px;color:var(--muted);line-height:1.9}
+.pg-ln{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.pg-ln a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;align-items:center;padding:18px 4px;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}
+.pg-ln b{font-size:1rem}.pg-ln small{grid-row:2;color:var(--muted);font-size:.85rem}
+.pg-ln i{grid-row:1/3;grid-column:2;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);position:relative;transition:background .25s,border-color .25s}
+.pg-ln i::after{content:"→";position:absolute;inset:0;display:grid;place-items:center;font-style:normal;font-size:.9rem}
+.pg-ln a:hover i{background:#15181E;border-color:#15181E;color:#fff}
+.card.pg-fm{box-shadow:none;border:1px solid var(--line);border-radius:28px}
+.pg-fm .fm input[type=text],.pg-fm .fm input[type=email],.pg-fm .fm input[type=tel],.pg-fm .fm textarea{border:1px solid transparent;background:#F3F5F8}
+.pg-fm .fm input:focus,.pg-fm .fm textarea:focus{background:#fff;border-color:#2D5B88;box-shadow:0 0 0 3px rgba(45,91,136,.15)}
+.pg-fm .fm label,.pg-fm .fm legend{color:var(--ink);font-weight:600}
+.pg-fm .chs label{border:1px solid var(--line);font-weight:500}
+.pg-fm .chs label:has(input:checked){border-color:#15181E;background:#15181E;color:#fff}
+.pg-fm .fm .rq{background:none;color:#C2412D;padding:0;margin-left:6px}
+.pg-fm .fm .op{background:none;color:var(--muted);padding:0;margin-left:6px}
+.pg-fm .fm .btn{background:#15181E;border-color:#15181E}
+.pg-hero{cursor:default}
+.pg-hero .rc-cp{margin-top:0}
+.pg-hero .crb{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btn.wh{background:#fff;color:#15181E;border-color:#fff}
+.btn.olw{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.5)}
+.btn.olw:hover{border-color:#fff}
+.pg-rows{margin:clamp(48px,6vw,80px) 0 0;border-top:1px solid var(--ink)}
+.pg-rows>div{display:grid;grid-template-columns:16em minmax(0,1fr);gap:24px;padding:28px 0;border-bottom:1px solid var(--line)}
+.pg-rows dt{font-weight:600;font-size:1.05rem;color:var(--ink)}
+.pg-rows dd{margin:0;line-height:1.9;color:var(--text)}
+.pg-rows dd p{margin:0}.pg-rows ul{margin:0;padding-left:1.2em}.pg-rows li+li{margin-top:4px}
+.pg-rows a{color:#2D5B88;font-weight:600}
+@media(max-width:900px){.pg2{grid-template-columns:minmax(0,1fr)}.pg-side{position:static}.pg-rows>div{grid-template-columns:minmax(0,1fr);gap:8px}}
 </style>"""
 
 
-def subpage(title, desc, path, body, noindex=False, script=""):
+def subpage(title, desc, path, body, noindex=False, script="", wide=False):
     return f'''<!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -94,7 +131,7 @@ def subpage(title, desc, path, body, noindex=False, script=""):
 </head>
 <body>
 {header}
-<main class="cpg"><div class="w">
+<main class="cpg{' wd' if wide else ''}"><div class="w">
 {body}
 </div></main>
 {footer}
@@ -104,9 +141,18 @@ def subpage(title, desc, path, body, noindex=False, script=""):
 '''
 
 
-CONTACT = '''<h1>お問い合わせ</h1>
-<p class="lead">内容を確認のうえ、担当者よりメールでご連絡します。</p>
-<div class="card">
+CONTACT = '''<div class="pgh"><h1 class="hd2"><span>CONTACT</span>お問い合わせ</h1></div>
+<div class="pg2">
+<div class="pg-side">
+  <p class="pg-cp">サービスのこと、取材や提携、採用のことなど、お気軽にご相談ください。</p>
+  <p class="pg-tx">内容を確認のうえ、担当者よりメールでご連絡します。</p>
+  <ul class="pg-ln">
+    <li><a href="/service/contact?type=doc"><b>資料請求</b><small>サービス資料をお送りします</small><i></i></a></li>
+    <li><a href="/service/tsugu"><b>急ぎの引き継ぎ</b><small>tsuguのご依頼はこちらから</small><i></i></a></li>
+    <li><a href="/careers"><b>採用について</b><small>カジュアル面談を受け付けています</small><i></i></a></li>
+  </ul>
+</div>
+<div class="card pg-fm">
 <form class="fm" id="fm" novalidate>
   <fieldset><legend>ご用件<span class="rq">必須</span></legend>
     <div class="chs">
@@ -131,6 +177,7 @@ CONTACT = '''<h1>お問い合わせ</h1>
   <button class="btn" type="submit" id="send">送信する</button>
 </form>
 <div class="done" id="done" hidden><h2>送信しました</h2><p>担当者よりメールでご連絡します。</p><a class="btn ol" href="/">トップへ戻る</a></div>
+</div>
 </div>'''
 
 CONTACT_JS = '''<script>
@@ -220,21 +267,17 @@ def news_items(items):
 NEWS_PAGE = f'''<h1>お知らせ</h1>
 <p class="lead">Samecallからのお知らせです。</p>
 <div class="card">{news_items(NEWS)}</div>'''
-CAREERS = '''<h1>採用</h1>
-<p class="lead">属人化という負債を、組織から取り除く。そのための仕組みを、一緒につくる仲間を探しています。</p>
-<div class="card cr">
-<h2>いまのSamecall</h2>
-<p>創業準備中（2027年設立予定）のスタートアップです。人とAIの答えをそろえる判断ナレッジ管理の<a href="/service/samecall">Samecall</a>と、AIが前任者に聞いて引き継ぎ書をつくる<a href="/service/tsugu">tsugu</a>を手がけています。</p>
-<h2>こんな方とお話ししたい</h2>
-<ul>
-<li>現場の判断や暗黙知が、人やAIのあいだで食い違う問題に関心がある方</li>
-<li>立ち上げ期のプロダクトと事業を、手を動かしてつくりたい方</li>
-<li>エンジニア・デザイナー・事業開発など、職種は問いません</li>
-</ul>
-<h2>募集の状況</h2>
-<p>現在、決まった求人の掲載はありません。まずはカジュアル面談で、お互いのことをお話ししましょう。応募の前提はありません。</p>
-<div class="crb"><a class="btn" href="/contact?type=recruit">カジュアル面談を申し込む</a><a class="btn ol" href="/mission">ミッションを見る</a></div>
-</div>'''
+CAREERS = '''<div class="pgh"><h1 class="hd2"><span>RECRUIT</span>採用情報</h1></div>
+<div class="rc-c pg-hero">
+  <p class="rc-cp">属人化という負債のない組織を、<br>一緒につくる仲間を探しています。</p>
+  <p class="rc-tx">決まった求人はまだありません。まずはカジュアル面談で、お互いのことをお話ししましょう。応募の前提はありません。</p>
+  <div class="crb"><a class="btn wh" href="/contact?type=recruit">カジュアル面談を申し込む</a><a class="btn olw" href="/mission">ミッションを見る</a></div>
+</div>
+<dl class="pg-rows">
+  <div><dt>いまのSamecall</dt><dd><p>2027年の設立に向けて準備中のスタートアップです。退職や異動で担当が替わるときに、前任者の頭の中まで後任へ渡す<a href="/service/tsugu">tsugu</a>と、人とAIの判断を一つの基準にそろえる<a href="/service/samecall">Samecall</a>を手がけています。</p></dd></div>
+  <div><dt>こんな方とお話ししたい</dt><dd><ul><li>現場の判断や暗黙知が、人やAIのあいだで食い違う問題に関心がある方</li><li>立ち上げ期のプロダクトと事業を、手を動かしてつくりたい方</li><li>エンジニア・デザイナー・事業開発など、職種は問いません</li></ul></dd></div>
+  <div><dt>募集の状況</dt><dd><p>現在、決まった求人の掲載はありません。カジュアル面談では、事業のこと・働き方のことを率直にお話しします。</p></dd></div>
+</dl>'''
 SUB_CSS = SUB_CSS.replace("</style>", """.nl{list-style:none;margin:0;padding:0}
 .nl li{display:grid;grid-template-columns:7em 6em minmax(0,1fr);gap:8px 16px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--line)}
 .nl li:first-child{padding-top:0}.nl li:last-child{border-bottom:0;padding-bottom:0}
@@ -296,9 +339,9 @@ os.makedirs(D)
 w = lambda name, text: open(os.path.join(D, name), "w").write(text)
 w("index.html", TOP)
 w("mission.html", MISSION)
-w("contact.html", subpage("お問い合わせ｜Samecall", "Samecallへのお問い合わせはこちらから。", "/contact", CONTACT, script=CONTACT_JS))
+w("contact.html", subpage("お問い合わせ｜Samecall", "Samecallへのお問い合わせはこちらから。", "/contact", CONTACT, script=CONTACT_JS, wide=True))
 w("news.html", subpage("お知らせ｜Samecall", "Samecallからのお知らせ。", "/news", NEWS_PAGE))
-w("careers.html", subpage("採用｜Samecall", "Samecallの採用情報。カジュアル面談を受け付けています。", "/careers", CAREERS))
+w("careers.html", subpage("採用｜Samecall", "Samecallの採用情報。カジュアル面談を受け付けています。", "/careers", CAREERS, wide=True))
 w("privacy.html", subpage("個人情報の取り扱い｜Samecall", "Samecallの個人情報の取り扱いについて。", "/privacy", PRIVACY))
 w("404.html", subpage("ページが見つかりません｜Samecall", "", "/404", NOTFOUND, noindex=True))
 w("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
