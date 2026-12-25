@@ -37,7 +37,7 @@ footer = f'''<footer><div class="w">
   <div class="fg">
     <div><a class="logo" href="/" aria-label="Samecall トップ">{WM}</a><p class="ftag">人に残すのは、決めることだけ。</p></div>
     <div><h4>会社</h4><ul><li><a href="/#solution">ソリューション</a></li><li><a href="/#company">会社概要</a></li><li><a href="/mission">ミッション・ビジョン</a></li><li><a href="/news">お知らせ</a></li><li><a href="/careers">採用</a></li></ul></div>
-    <div><h4>ソリューション</h4><ul><li><a href="{E(cfg["service_url"])}/samecall">Samecall（判断ナレッジ管理）</a></li><li><a href="{E(cfg["service_url"])}/tsugu">tsugu（AI引き継ぎ）</a></li></ul></div>
+    <div><h4>ソリューション</h4><ul><li><a href="{E(cfg["service_url"])}/tsugu">tsugu（AI引き継ぎ）</a></li><li><a href="{E(cfg["service_url"])}/samecall">Samecall（判断ナレッジ管理）</a></li></ul></div>
     <div><h4>お問い合わせ</h4><ul><li><a href="{E(cfg["service_url"])}/contact?type=doc">資料請求</a></li><li><a href="/contact">お問い合わせ</a></li><li><a href="/privacy">個人情報の取り扱い</a></li></ul></div>
   </div>
   <div class="fb"><small>© 2026 Samecall</small></div>
@@ -256,7 +256,7 @@ TOP = f'''<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-{head_meta("Samecall｜属人化という負債を、組織から取り除く。", "Samecallは、判断を組織に残し、人もAIも迷わず動ける仕組みをつくります。判断ナレッジ管理「Samecall」とAI引き継ぎサービス「tsugu」を提供しています。", "/")}
+{head_meta("Samecall｜属人化という負債を、組織から取り除く。", "Samecallは、判断を組織に残し、人もAIも迷わず動ける仕組みをつくります。AI引き継ぎサービス「tsugu」と判断ナレッジ管理「Samecall」を提供しています。", "/")}
 {fonts}
 {style}
 </head>
