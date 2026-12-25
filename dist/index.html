@@ -999,7 +999,6 @@ a:hover .svc-m i::before,a:hover>i::before,.mo:hover i::before{transform:transla
 .mvn{padding-top:0!important}
 .mvn .svc-sn+.svc-sn{margin-top:0;border-top:0}
 
-.sls .pcat{font-size:.62em}
 
 /* 事業内容：プロダクトのイラスト */
 .sol-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(32px,5vw,72px);align-items:center}
@@ -1010,6 +1009,7 @@ a:hover .svc-m i::before,a:hover>i::before,.mo:hover i::before{transform:transla
 .sol-fig:hover{transform:translateY(-4px)}
 .sol-fig img{display:block;width:100%;height:auto}
 @media(max-width:900px){.sol-g{grid-template-columns:minmax(0,1fr)}.sol-g.rv .sol-t{order:0}.sol-fig{max-width:620px;margin:0 auto}}
+.sol .sol-ld{max-width:46em;margin:calc(clamp(40px,5vw,64px) * -.5) 0 clamp(56px,7vw,88px);font-size:1rem;line-height:2;color:var(--text)}
 </style>
 </head>
 <body>
@@ -1072,10 +1072,7 @@ const sc=()=>document.documentElement.classList.toggle("scrolled",scrollY>8);add
 <section id="solution" aria-labelledby="sol-h">
 <div class="sec sol" id="handover"><div class="w">
   <h2 class="hd2 sol-h" id="sol-h"><span>SERVICE</span>事業内容</h2>
-  <ul class="sls">
-    <li><a href="/service/tsugu"><span class="no">01</span><b>tsugu<span class="pcat">AI引き継ぎ</span></b><small>前任者1名分から、最短5営業日でお渡し</small></a></li>
-    <li><a href="/service/samecall"><span class="no">02</span><b>Samecall<span class="pcat">判断ナレッジ管理</span></b><small>人とAIの答えを、一つの基準にそろえる</small></a></li>
-  </ul>
+  <p class="sol-ld">属人化という負債を、組織から取り除く。そのために私たちは、AIと人、人と人のあいだで「誰が、何を、どの基準で判断しているか」を明らかにし、担当が替わっても、AIに任せても、同じ判断が続く仕組みを提供しています。<br>人が替わる場面には、前任者の頭の中まで後任へ渡す「tsugu」。日々の業務には、人とAIの判断を一つの基準にそろえる「Samecall」。</p>
   <div class="sol-g">
     <div class="sol-t"><div class="ttl sub"><p class="ey">SOLUTION 01</p><h3>tsugu<span class="pcat">AI引き継ぎ</span></h3><p>急ぎの引き継ぎにも。<br>前任者のやり取りとコードから、人のつながりとシステムの依存を引き継ぎ書に。<br>前任者1名分から、最短5営業日でお渡しします。</p></div>
     <div class="rbl"><a class="btn dk" href="/service/tsugu">tsuguを見る →</a></div></div>
