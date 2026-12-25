@@ -37,7 +37,7 @@ footer = f'''<footer><div class="w">
   <div class="fg">
     <div><a class="logo" href="/" aria-label="Samecall トップ">{WM}</a><p class="ftag">人に残すのは、決めることだけ。</p></div>
     <div><h4>会社</h4><ul><li><a href="/#solution">ソリューション</a></li><li><a href="/#company">会社概要</a></li><li><a href="/mission">ミッション・ビジョン</a></li><li><a href="/news">お知らせ</a></li><li><a href="/careers">採用</a></li></ul></div>
-    <div><h4>ソリューション</h4><ul><li><a href="{E(cfg["service_url"])}/samecall">判断基準の管理</a></li><li><a href="{E(cfg["service_url"])}/spot">引き継ぎ支援</a></li></ul></div>
+    <div><h4>ソリューション</h4><ul><li><a href="{E(cfg["service_url"])}/samecall">Samecall（判断ナレッジ管理）</a></li><li><a href="{E(cfg["service_url"])}/spot">tsugu（AI引き継ぎ）</a></li></ul></div>
     <div><h4>お問い合わせ</h4><ul><li><a href="{E(cfg["service_url"])}/contact?type=doc">資料請求</a></li><li><a href="/contact">お問い合わせ</a></li><li><a href="/privacy">個人情報の取り扱い</a></li></ul></div>
   </div>
   <div class="fb"><small>© 2026 Samecall</small></div>
@@ -223,7 +223,7 @@ CAREERS = '''<h1>採用</h1>
 <p class="lead">属人化という負債を、組織から取り除く。そのための仕組みを、一緒につくる仲間を探しています。</p>
 <div class="card cr">
 <h2>いまのSamecall</h2>
-<p>創業準備中（2027年設立予定）のスタートアップです。人とAIの答えをそろえる<a href="/service/samecall">判断基準の管理（SaaS）</a>と、急ぎの<a href="/service/spot">引き継ぎ支援</a>を手がけています。</p>
+<p>創業準備中（2027年設立予定）のスタートアップです。人とAIの答えをそろえる判断ナレッジ管理の<a href="/service/samecall">Samecall</a>と、AIが前任者に聞いて引き継ぎ書をつくる<a href="/service/spot">tsugu</a>を手がけています。</p>
 <h2>こんな方とお話ししたい</h2>
 <ul>
 <li>現場の判断や暗黙知が、人やAIのあいだで食い違う問題に関心がある方</li>
@@ -255,7 +255,7 @@ TOP = f'''<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-{head_meta("Samecall｜属人化という負債を、組織から取り除く。", "Samecallは、判断を組織に残し、人もAIも迷わず動ける仕組みをつくります。判断基準の管理（SaaS）と引き継ぎ支援を提供しています。", "/")}
+{head_meta("Samecall｜属人化という負債を、組織から取り除く。", "Samecallは、判断を組織に残し、人もAIも迷わず動ける仕組みをつくります。判断ナレッジ管理「Samecall」とAI引き継ぎサービス「tsugu」を提供しています。", "/")}
 {fonts}
 {style}
 </head>
