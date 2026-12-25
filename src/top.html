@@ -24,35 +24,94 @@
   </div>
 </div></section>
 
-<section class="sec svc" id="solution" aria-labelledby="svc-h"><div class="w">
-  <div class="svc-hd">
-    <h2 class="hd2" id="svc-h"><span>SERVICE</span>事業内容</h2>
-    <p>判断を「ためて、そろえる」SaaSと、目の前の引き継ぎを支えるサービス。<br>ふたつの入り口から、組織の判断を残します。</p>
-  </div>
-  <div class="svc-ls">
-    <a class="svc-c" id="samecall" href="{{SERVICE_URL}}/samecall">
-      <figure><img src="/svc-ledger.jpg" alt="判断台帳の画面" width="1200" height="750" loading="lazy"></figure>
-      <div class="svc-b">
-        <p class="svc-t"><span>01</span>SaaS</p>
-        <h3>判断基準の管理</h3>
-        <p class="svc-cp">AIの答えも、人の答えも、ひとつの基準に。</p>
-        <p>Slack・メール・CRM・AIとのやり取りから判断を集め、食い違いを見つけて一つの基準に。外れた回答は、顧客に届く前に止めます。</p>
-        <span class="svc-m">詳しく見る<i></i></span>
+<section id="solution" aria-labelledby="sol-h">
+<div class="sec sol" id="samecall"><div class="w">
+  <h2 class="hd2 sol-h" id="sol-h"><span>SERVICE</span>事業内容</h2>
+  <ul class="sls">
+    <li><a href="{{SERVICE_URL}}/samecall"><span class="no">01</span><b>判断基準の管理</b><small>人とAIの答えを、一つの基準にそろえる</small></a></li>
+    <li><a href="{{SERVICE_URL}}/spot"><span class="no">02</span><b>引き継ぎ支援</b><small>前任者1名分から、最短5営業日でお渡し</small></a></li>
+  </ul>
+  <div class="ttl sub"><p class="ey">SOLUTION 01</p><h3>判断基準の管理</h3><p>誰が・いつ・AIに何を答えさせたかを集め、食い違いを見つけて一つの基準に。<br>その基準で、AIも人も同じ答えを返します。</p></div>
+  <ol class="wfs">
+    <li><b>1</b><span>集める</span><small>人とAIのやり取りを、誰が・いつ付きで集める</small></li>
+    <li><b>2</b><span>そろえる</span><small>食い違いを見つけ、決めた人と理由つきで一つにする</small></li>
+    <li><b>3</b><span>守る</span><small>AIも人も基準どおりに答え、違う回答は顧客に出る前に止める</small></li>
+  </ol>
+  <div class="wf" aria-hidden="true">
+    <div class="mb"><i></i><i></i><i></i><span>Samecall</span></div>
+    <div class="xwg">
+      <div class="xc">
+        <h5><b>1</b>集める</h5>
+        <div class="xfr" data-k="1"><span class="xtg">AI</span><p><small>3/12 佐藤 → B物産</small>値引きは10%まで可能です</p></div>
+        <div class="xfr" data-k="2"><span class="xtg">AI</span><p><small>5/08 田中 → C建設</small>値引きは7%までです</p></div>
+        <div class="xfr" data-k="3"><span class="xtg">Slack</span><p><small>6/02 鈴木</small>長谷川さんは8%までと言っていた</p></div>
       </div>
-    </a>
-    <a class="svc-c" id="handover" href="{{SERVICE_URL}}/spot">
-      <figure><img src="/svc-handover.jpg" alt="引き継ぎ一覧の画面" width="1200" height="712" loading="lazy"></figure>
-      <div class="svc-b">
-        <p class="svc-t"><span>02</span>スポット</p>
-        <h3>引き継ぎ支援</h3>
-        <p class="svc-cp">急な退職・異動にも、前任者1名分から。</p>
-        <p>前任者のやり取りとコードから、人のつながりとシステムの依存を洗い出し、最短5営業日で引き継ぎ書にしてお渡しします。</p>
-        <span class="svc-m">詳しく見る<i></i></span>
+      <div class="xcn" data-a="4"><i></i></div>
+      <div class="xc">
+        <h5><b>2</b>そろえる</h5>
+        <div class="xjc xng" data-k="5"><b>値引きの上限：答えが3通り</b><dl class="xjf"><dt>10%</dt><dd>佐藤（AI）3/12</dd><dt>7%</dt><dd>田中（AI）5/08</dd><dt>8%</dt><dd>鈴木 6/02</dd></dl></div>
+        <div class="xjc" data-k="7"><b>値引きは7%までに統一</b><dl class="xjf" data-k="8"><dt>理由</dt><dd>年間契約の顧客のみ</dd><dt>決めた人</dt><dd>長谷川 管理本部長 6/10</dd></dl></div>
       </div>
-    </a>
+      <div class="xcn" data-a="9"><i></i></div>
+      <div class="xc">
+        <h5><b>3</b>守る</h5>
+        <div class="xar q" data-k="10"><span class="xbd">依頼</span><p>B物産から10%値引きの相談</p></div>
+        <div class="xar a" data-k="11"><span class="xbd">AI</span><p>7%までで回答<small>根拠：長谷川 管理本部長の判断（6/10）</small></p></div>
+        <div class="xar q" data-k="12"><span class="xbd">下書き</span><p>「10%まで可能です」</p></div>
+        <div class="xar h" data-k="13"><span class="xbd">停止</span><p>台帳と食い違うため送信前に停止<small>佐藤に確認を依頼</small></p></div>
+      </div>
+    </div>
   </div>
+  <div class="rbl"><a class="btn dk" href="{{SERVICE_URL}}/samecall">判断基準の管理を見る →</a></div>
+</div></div>
+
+<div class="sec sol xrb" id="handover"><div class="w">
+  <div class="ttl sub"><p class="ey">SOLUTION 02</p><h3>引き継ぎ支援</h3><p>急ぎの引き継ぎにも。<br>前任者のやり取りとコードから、人のつながりとシステムの依存を引き継ぎ書に。<br>前任者1名分から、最短5営業日でお渡しします。</p></div>
+  <ol class="wfs">
+    <li><b>1</b><span>集める</span><small>メール・チャット・リポジトリを集める</small></li>
+    <li><b>2</b><span>洗い出す</span><small>人のつながりと、コードの依存を見える形に</small></li>
+    <li><b>3</b><span>まとめる</span><small>誰に聞くか・何が止まると困るかを引き継ぎ書一冊に</small></li>
+  </ol>
+  <div class="wf" aria-hidden="true">
+    <div class="mb"><i></i><i></i><i></i><span>Samecall ・ 引き継ぎ</span></div>
+    <div class="xwg">
+      <div class="xc">
+        <h5><b>1</b>集める</h5>
+        <div class="xfr" data-k="1"><span class="xtg">Slack</span><p><small>山本 健</small>1,240件</p></div>
+        <div class="xfr" data-k="2"><span class="xtg">Gmail</span><p><small>B物産ほか</small>3,812件</p></div>
+        <div class="xfr" data-k="3"><span class="xtg">GitHub</span><p><small>billing-api ほか</small>4リポジトリ</p></div>
+      </div>
+      <div class="xcn" data-a="4"><i></i></div>
+      <div class="xc">
+        <h5><b>2</b>洗い出す</h5>
+        <div class="xar a" data-k="5"><span class="xbd">人</span><p>長谷川 管理本部長<small>B物産の値引きを実質決めている</small></p></div>
+        <div class="xar a" data-k="6"><span class="xbd">人</span><p>今井（情報システム課）<small>夜間連携が止まったときの連絡先</small></p></div>
+        <div class="xar h" data-k="7"><span class="xbd">依存</span><p>billing-api → 会計SaaS<small>APIキーが山本の個人名義</small></p></div>
+        <div class="xar h" data-k="8"><span class="xbd">依存</span><p>月次照合 → 共有DriveのCSV<small>毎月3日に山本が手で配置</small></p></div>
+      </div>
+      <div class="xcn" data-a="9"><i></i></div>
+      <div class="xc">
+        <h5><b>3</b>まとめる</h5>
+        <div class="xdoc">
+          <div class="xdh" data-k="10"><small>引き継ぎ書</small><b>山本 健 → 中村 さくら</b></div>
+          <dl>
+            <div data-k="11"><dt>関係者</dt><dd>4人<small>決める人・頼る人を明記</small></dd></div>
+            <div data-k="12"><dt>依存</dt><dd>3件<small>止まると困る順に並べ替え</small></dd></div>
+            <div data-k="13"><dt>要対応</dt><dd>APIキーを組織名義へ<small>離任日 1/15 まで</small></dd></div>
+          </dl>
+          <span class="xok" data-k="14">完成</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="rbl"><a class="btn dk" href="{{SERVICE_URL}}/spot">引き継ぎ支援を見る →</a></div>
   <a class="svc-sn" href="{{SERVICE_URL}}/scenes"><span>USE CASES</span><b>活用シーンを見る</b><small>営業の条件回答・問い合わせ対応・AIエージェントの導入・担当替え</small><i></i></a>
-</div></section>
+</div></div>
+</section>
+<script>(()=>{const rm=matchMedia("(prefers-reduced-motion: reduce)").matches;document.querySelectorAll(".wf").forEach(w=>{const st=[...w.parentElement.querySelectorAll(".wfs li")],it=[...w.querySelectorAll("[data-k]")],cn=[...w.querySelectorAll(".xcn")],END=18;let k=0,t=null;
+const set=n=>{k=n;it.forEach(e=>e.classList.toggle("on",+e.dataset.k<=k));cn.forEach(e=>e.classList.toggle("on",k>=+e.dataset.a&&k<+e.dataset.a+2));const s=k<5?0:k<9?1:2;st.forEach((e,i)=>{e.classList.toggle("on",i===s);e.classList.toggle("dn",i<s)})};
+if(rm){set(14);cn.forEach(e=>e.classList.remove("on"));st.forEach(e=>{e.classList.remove("dn");e.classList.add("on")});return}
+set(0);new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){if(!t)t=setInterval(()=>set(k>=END?0:k+1),700)}else{clearInterval(t);t=null}}),{threshold:.3}).observe(w)})})();</script>
 
 <section class="sec nw" id="news" aria-labelledby="nw-h"><div class="w">
   <div class="nw-hd"><h2 class="hd2" id="nw-h"><span>NEWS</span>お知らせ</h2><a class="mo" href="/news">一覧を見る<i></i></a></div>
