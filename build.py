@@ -216,10 +216,14 @@ def news_items(items):
             t = f'<a href="{E(n["url"])}">{t}</a>'
         out.append(f'<li><time datetime="{E(n["date"])}">{fd(n["date"])}</time><span class="nc">{E(n["cat"])}</span><p>{t}</p></li>')
     return '<ul class="nl">' + "".join(out) + "</ul>"
-def fv_news(n):
-    href = E(n.get("url") or "/news")
-    return (f'<a class="fv-nw" href="{href}"><span class="fv-nl">NEWS</span><time datetime="{E(n["date"])}">{fd(n["date"])}</time>'
-            f'<span class="fv-nt">{E(n["title"])}</span><i></i></a>')
+def news_cards(items):
+    out = []
+    for n in items:
+        href = E(n.get("url") or "/news")
+        out.append(f'<li><a href="{href}"><span class="nc-th" aria-hidden="true"><b>Samecall</b><small>{E(n["cat"])}</small></span>'
+                   f'<span class="nc-m"><span class="nc-c">{E(n["cat"])}</span><time datetime="{E(n["date"])}">{fd(n["date"])}</time></span>'
+                   f'<span class="nc-t">{E(n["title"])}</span></a></li>')
+    return '<ul class="ncs">' + "".join(out) + "</ul>"
 NEWS_PAGE = f'''<h1>お知らせ</h1>
 <p class="lead">Samecallからのお知らせです。</p>
 <div class="card">{news_items(NEWS)}</div>'''
@@ -266,7 +270,7 @@ TOP = f'''<!DOCTYPE html>
 <body>
 {header}
 <main>
-{rd("top.html").replace("{{SERVICE_URL}}", E(cfg["service_url"])).replace("{{MARK}}", MARK(30)).replace("{{COMPANY}}", E(cfg["company"])).replace("{{REP}}", E(cfg["representative"])).replace("{{NEWS}}", news_items(NEWS[:3])).replace("{{FVNEWS}}", fv_news(NEWS[0]))}
+{rd("top.html").replace("{{SERVICE_URL}}", E(cfg["service_url"])).replace("{{MARK}}", MARK(30)).replace("{{COMPANY}}", E(cfg["company"])).replace("{{REP}}", E(cfg["representative"])).replace("{{NEWS}}", news_items(NEWS[:3])).replace("{{NEWSCARDS}}", news_cards(NEWS[:3]))}
 </main>
 {footer}
 {rd("theme.js.html")}</body>
