@@ -35,7 +35,7 @@ header = (rd("nav.html").replace("{{G}}", "").replace("{{MODS}}", " st").replace
           + "\n" + rd("nav.js.html"))
 footer = f'''<footer><div class="w">
   <div class="fg">
-    <div><a class="logo" href="/" aria-label="Samecall トップ">{WM}</a><p class="ftag">人は「創る」と「継ぐ」へ。<br>それ以外は、AIへ。</p></div>
+    <div><a class="logo" href="/" aria-label="Samecall トップ">{WM}</a><p class="ftag">判断基準を見える化し、<br><span style="display:inline-block">人を「その人でなくてもいい仕事」から</span><span style="display:inline-block">解き放つ。</span></p></div>
     <div><h4>会社</h4><ul><li><a href="/#solution">ソリューション</a></li><li><a href="/company">会社概要</a></li><li><a href="/mission">ミッション・ビジョン</a></li><li><a href="/news">お知らせ</a></li><li><a href="/careers">採用</a></li></ul></div>
     <div><h4>ソリューション</h4><ul><li><a href="{E(cfg["service_url"])}/tsugu">tsugu（引き継ぎ書作成）</a></li><li><a href="{E(cfg["service_url"])}/samecall">Samecall（判断ナレッジ管理）</a></li></ul></div>
     <div><h4>お問い合わせ</h4><ul><li><a href="{E(cfg["service_url"])}/contact?type=doc">資料請求</a></li><li><a href="/contact">お問い合わせ</a></li><li><a href="/privacy">個人情報の取り扱い</a></li></ul></div>
@@ -338,7 +338,7 @@ MISSION = f'''<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-{head_meta("ミッション・ビジョン｜Samecall", "Samecallのミッションは、判断基準を見える化し、人は「創る」と「継ぐ」へ、それ以外はAIへ。ビジョンは、AI経済のラストワンマイルで世界のデファクトになること。", "/mission")}
+{head_meta("ミッション・ビジョン｜Samecall", "Samecallのミッションは、判断基準を見える化し、人を「その人でなくてもいい仕事」から解き放つこと。ビジョンは、AI経済のラストワンマイルで世界のデファクトになること。", "/mission")}
 {fonts}
 {style}
 </head>
