@@ -35,8 +35,8 @@ header = (rd("nav.html").replace("{{G}}", "").replace("{{MODS}}", " st").replace
           + "\n" + rd("nav.js.html"))
 footer = f'''<footer><div class="w">
   <div class="fg">
-    <div><a class="logo" href="/" aria-label="Samecall トップ">{WM}</a><p class="ftag">判断が、<br>人にもAIにも依存しない組織へ。</p></div>
-    <div><h4>会社</h4><ul><li><a href="/#solution">ソリューション</a></li><li><a href="/#company">会社概要</a></li><li><a href="/mission">ミッション・ビジョン</a></li><li><a href="/news">お知らせ</a></li><li><a href="/careers">採用</a></li></ul></div>
+    <div><a class="logo" href="/" aria-label="Samecall トップ">{WM}</a><p class="ftag">判断が、人にもAIにも依存しない組織へ。</p></div>
+    <div><h4>会社</h4><ul><li><a href="/#solution">ソリューション</a></li><li><a href="/company">会社概要</a></li><li><a href="/mission">ミッション・ビジョン</a></li><li><a href="/news">お知らせ</a></li><li><a href="/careers">採用</a></li></ul></div>
     <div><h4>ソリューション</h4><ul><li><a href="{E(cfg["service_url"])}/tsugu">tsugu（AI引き継ぎ）</a></li><li><a href="{E(cfg["service_url"])}/samecall">Samecall（判断ナレッジ管理）</a></li></ul></div>
     <div><h4>お問い合わせ</h4><ul><li><a href="{E(cfg["service_url"])}/contact?type=doc">資料請求</a></li><li><a href="/contact">お問い合わせ</a></li><li><a href="/privacy">個人情報の取り扱い</a></li></ul></div>
   </div>
@@ -324,12 +324,12 @@ w("mission.html", MISSION)
 w("contact.html", subpage("お問い合わせ｜Samecall", "Samecallへのお問い合わせはこちらから。", "/contact", CONTACT, script=CONTACT_JS, wide=True))
 w("news.html", subpage("お知らせ｜Samecall", "Samecallからのお知らせ。", "/news", NEWS_PAGE))
 w("careers.html", subpage("採用｜Samecall", "Samecallの採用情報。カジュアル面談を受け付けています。", "/careers", CAREERS, wide=True))
-w("company.html", subpage("会社概要｜Samecall", "Samecallの会社概要。", "/company", COMPANY_PAGE, noindex=True, wide=True))
+w("company.html", subpage("会社概要｜Samecall", "Samecallの会社概要。", "/company", COMPANY_PAGE, wide=True))
 w("privacy.html", subpage("個人情報の取り扱い｜Samecall", "Samecallの個人情報の取り扱いについて。", "/privacy", PRIVACY))
 w("404.html", subpage("ページが見つかりません｜Samecall", "", "/404", NOTFOUND, noindex=True))
 w("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
 w("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-  + "".join(f"<url><loc>{BASE}{p}</loc></url>\n" for p in ["/", "/mission", "/news", "/careers", "/contact", "/privacy"]) + "</urlset>\n")
+  + "".join(f"<url><loc>{BASE}{p}</loc></url>\n" for p in ["/", "/mission", "/company", "/news", "/careers", "/contact", "/privacy"]) + "</urlset>\n")
 w("_headers", "/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: DENY\n"
   "  Strict-Transport-Security: max-age=31536000\n  Permissions-Policy: camera=(), microphone=(), geolocation=()\n")
 for f in os.listdir(os.path.join(R, "assets")):
