@@ -338,7 +338,7 @@ MISSION = f'''<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-{head_meta("ミッション・ビジョン｜Samecall", "Samecallのミッションは、判断基準を見える化し、人を「その人でなくてもいい仕事」から解き放つこと。ビジョンは、AI経済のラストワンマイルで世界のデファクトになること。", "/mission")}
+{head_meta("ミッション・ビジョン｜Samecall", "Samecallのミッションは、判断基準を見える化し、人を「その人でなくてもいい仕事」から解き放つこと。ビジョンは、AIに渡しきれない「最後の一線」を、いつも明確にする世界標準になること。", "/mission")}
 {fonts}
 {style}
 </head>
