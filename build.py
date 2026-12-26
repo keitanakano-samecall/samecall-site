@@ -37,7 +37,7 @@ footer = f'''<footer><div class="w">
   <div class="fg">
     <div><a class="logo" href="/" aria-label="Samecall トップ">{WM}</a><p class="ftag">判断が、人にもAIにも依存しない組織へ。</p></div>
     <div><h4>会社</h4><ul><li><a href="/#solution">ソリューション</a></li><li><a href="/company">会社概要</a></li><li><a href="/mission">ミッション・ビジョン</a></li><li><a href="/news">お知らせ</a></li><li><a href="/careers">採用</a></li></ul></div>
-    <div><h4>ソリューション</h4><ul><li><a href="{E(cfg["service_url"])}/tsugu">tsugu（AI引き継ぎ）</a></li><li><a href="{E(cfg["service_url"])}/samecall">Samecall（判断ナレッジ管理）</a></li></ul></div>
+    <div><h4>ソリューション</h4><ul><li><a href="{E(cfg["service_url"])}/tsugu">tsugu（引き継ぎ書作成）</a></li><li><a href="{E(cfg["service_url"])}/samecall">Samecall（判断ナレッジ管理）</a></li></ul></div>
     <div><h4>お問い合わせ</h4><ul><li><a href="{E(cfg["service_url"])}/contact?type=doc">資料請求</a></li><li><a href="/contact">お問い合わせ</a></li><li><a href="/privacy">個人情報の取り扱い</a></li></ul></div>
   </div>
   <div class="fb"><small>© 2026 Samecall</small></div>
@@ -246,7 +246,7 @@ COMPANY_PAGE = f'''<div class="pgh"><h1 class="hd2"><span>COMPANY</span>会社�
   <dt>会社名</dt><dd>{E(cfg["company"])}</dd>
   <dt>代表者</dt><dd>{E(cfg["representative"])}</dd>
   <dt>設立</dt><dd>2027年予定（創業準備中）</dd>
-  <dt>事業内容</dt><dd>AI引き継ぎサービス「<a href="/service/tsugu">tsugu</a>」の開発・提供<br>判断ナレッジ管理「<a href="/service/samecall">Samecall</a>」の開発・提供</dd>
+  <dt>事業内容</dt><dd>引き継ぎ書作成サービス「<a href="/service/tsugu">tsugu</a>」の開発・提供<br>判断ナレッジ管理「<a href="/service/samecall">Samecall</a>」の開発・提供</dd>
 </dl>
 <!-- 代表紹介：公開するときはこのコメントを外して中身を書く
 <section class="pg-rep">
@@ -281,7 +281,7 @@ TOP = f'''<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-{head_meta("Samecall｜属人化という負債を、組織から取り除く。", "Samecallは、判断を組織に残し、人もAIも迷わず動ける仕組みをつくります。AI引き継ぎサービス「tsugu」と判断ナレッジ管理「Samecall」を提供しています。", "/")}
+{head_meta("Samecall｜属人化という負債を、組織から取り除く。", "Samecallは、判断を組織に残し、人もAIも迷わず動ける仕組みをつくります。引き継ぎ書作成サービス「tsugu」と判断ナレッジ管理「Samecall」を提供しています。", "/")}
 {fonts}
 {style}
 </head>
