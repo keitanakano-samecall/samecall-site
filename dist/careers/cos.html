@@ -964,6 +964,8 @@ b,strong,h4,h5,h6,summary,th{font-weight:600!important}
 .pg-intro{max-width:46em}.pg-intro p{margin:0;line-height:1.9;color:var(--text)}
 .pg-intro .pg-cp{margin:0 0 16px;font-size:clamp(1.3rem,2.2vw,1.75rem);font-weight:600;line-height:1.5;color:var(--ink)}
 .pg-intro .crb{margin-top:28px}
+.pg-val p+p{margin-top:12px}.pg-val b{display:block;margin-bottom:2px;color:var(--ink)}.pg-val .pg-val-nt{margin-top:18px;font-size:.9rem;color:var(--muted)}
+.pg-apply{margin-top:clamp(48px,6vw,72px);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 24px;padding:28px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--line)}.pg-apply p{margin:0;font-weight:600;color:var(--ink)}
 /* ===== コーポレートトップ：上は中央寄せのファーストビュー、下は白地と文字組み ===== */
 .hd2{display:grid;gap:14px;margin:0;color:var(--ink);font-size:.92rem;font-weight:700;letter-spacing:.08em}
 .hd2>span{font:600 clamp(2.6rem,6.4vw,5.4rem)/1 var(--fp);letter-spacing:-.035em;color:var(--ink)}
@@ -1181,13 +1183,15 @@ const sc=()=>document.documentElement.classList.toggle("scrolled",scrollY>8);add
 </div>
 <dl class="pg-rows">
   <div><dt>主な業務</dt><dd><ul><li>経営課題を整理し、重要なプロジェクトを推進・管理する</li><li>設立や資金調達に向けて、事業計画や資料をつくる</li><li>営業・PoC案件の推進や、パートナーとの調整を担う</li><li>採用やオンボーディングなど、組織づくりを進める</li><li>社内の判断ルールやオペレーションを設計する（自社でSamecallを体現する）</li></ul></dd></div>
-  <div><dt>必須の経験</dt><dd><ul><li>事業会社・コンサルティングファーム・スタートアップなどでの事業推進やPMOの経験</li><li>曖昧なテーマを構造化し、関係者を巻き込んで実行した経験</li><li>数字にもとづいて計画を立てた経験</li></ul></dd></div>
-  <div><dt>歓迎する経験</dt><dd><ul><li>スタートアップの立ち上げや資金調達の経験</li><li>BtoBの営業・事業開発の経験</li><li>経営企画・財務の経験</li><li>人事・採用の経験</li></ul></dd></div>
-  <div><dt>こんな方と働きたい</dt><dd><ul><li>何でも引き取り、仕組みにして手放せる方</li><li>代表と率直に議論できる方</li><li>変化の多い状況を楽しめる方</li></ul></dd></div>
+  <div><dt>求める人物像</dt><dd class="pg-val"><p><b>パッション</b>属人化という負債を組織からなくすことに、本気で向き合える方</p>
+<p><b>AIファースト</b>いま使えるテクノロジーで何ができるかを常に試し、最適解を探し続けられる方</p>
+<p><b>顧客第一</b>顧客の現場に足を運び、顧客の成果を何より優先できる方</p></dd></div>
+  <div><dt>あればなおよし</dt><dd><ul><li>事業推進・PMO・経営企画の経験</li><li>スタートアップの立ち上げや資金調達の経験</li><li>BtoBの営業・事業開発の経験</li><li>人事・採用の経験</li></ul></dd></div>
   <div><dt>雇用形態</dt><dd><p>面談のうえご相談します。設立前のため、業務委託・副業からの参画も歓迎します。</p></dd></div>
   <div><dt>勤務地</dt><dd><p>リモート中心（必要に応じて対面）</p></dd></div>
   <div><dt>選考の流れ</dt><dd><p>カジュアル面談 → 面接（2〜3回） → オファー</p></dd></div>
 </dl>
+<div class="pg-apply"><p>応募・ご相談は、こちらからお気軽にどうぞ。</p><a class="btn dk" href="/contact?type=recruit">応募する</a></div>
 </div></main>
 <footer><div class="w">
   <div class="fg">

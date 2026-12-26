@@ -964,6 +964,8 @@ b,strong,h4,h5,h6,summary,th{font-weight:600!important}
 .pg-intro{max-width:46em}.pg-intro p{margin:0;line-height:1.9;color:var(--text)}
 .pg-intro .pg-cp{margin:0 0 16px;font-size:clamp(1.3rem,2.2vw,1.75rem);font-weight:600;line-height:1.5;color:var(--ink)}
 .pg-intro .crb{margin-top:28px}
+.pg-val p+p{margin-top:12px}.pg-val b{display:block;margin-bottom:2px;color:var(--ink)}.pg-val .pg-val-nt{margin-top:18px;font-size:.9rem;color:var(--muted)}
+.pg-apply{margin-top:clamp(48px,6vw,72px);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 24px;padding:28px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--line)}.pg-apply p{margin:0;font-weight:600;color:var(--ink)}
 /* ===== コーポレートトップ：上は中央寄せのファーストビュー、下は白地と文字組み ===== */
 .hd2{display:grid;gap:14px;margin:0;color:var(--ink);font-size:.92rem;font-weight:700;letter-spacing:.08em}
 .hd2>span{font:600 clamp(2.6rem,6.4vw,5.4rem)/1 var(--fp);letter-spacing:-.035em;color:var(--ink)}
@@ -1181,13 +1183,15 @@ const sc=()=>document.documentElement.classList.toggle("scrolled",scrollY>8);add
 </div>
 <dl class="pg-rows">
   <div><dt>主な業務</dt><dd><ul><li>Slack・メール・CRM・GitHubなど、顧客のツールとのデータ連携と取り込みを実装する</li><li>LLMを使った抽出・整理のロジックを調整し、精度を評価する</li><li>PoCを設計・実行し、確認工数や食い違い件数で効果を測る</li><li>現場で得た知見をプロダクトに戻し、共通の機能にする</li><li>顧客の情報システム部門と、権限やセキュリティを調整する</li></ul></dd></div>
-  <div><dt>必須の経験</dt><dd><ul><li>Python・TypeScriptなどでの実務開発経験</li><li>API連携やデータパイプラインの構築経験</li><li>LLMのAPIを使った開発経験</li><li>顧客と直接やりとりしながら開発を進めた経験</li></ul></dd></div>
-  <div><dt>歓迎する経験</dt><dd><ul><li>Salesforce・Slack・Google Workspaceなど、SaaSとの連携開発の経験</li><li>RAGや、LLMの評価設計の経験</li><li>コンサルティングファームやSIerでの導入経験</li><li>GCP・AWSなどクラウドでの開発・運用経験</li></ul></dd></div>
-  <div><dt>こんな方と働きたい</dt><dd><ul><li>顧客の課題を、自分ごととして解ける方</li><li>まず出して、すばやく直すことを楽しめる方</li><li>個別対応と共通化のバランスを考えられる方</li></ul></dd></div>
+  <div><dt>求める人物像</dt><dd class="pg-val"><p><b>パッション</b>属人化という負債を組織からなくすことに、本気で向き合える方</p>
+<p><b>AIファースト</b>いま使えるテクノロジーで何ができるかを常に試し、最適解を探し続けられる方</p>
+<p><b>顧客第一</b>顧客の現場に足を運び、顧客の成果を何より優先できる方</p></dd></div>
+  <div><dt>あればなおよし</dt><dd><ul><li>Python・TypeScriptなどでの開発経験</li><li>LLMのAPIやRAGを使った開発経験</li><li>Salesforce・Slack・Google Workspaceなど、SaaSとの連携開発の経験</li><li>顧客と直接やりとりしながら導入を進めた経験</li></ul></dd></div>
   <div><dt>雇用形態</dt><dd><p>面談のうえご相談します。設立前のため、業務委託・副業からの参画も歓迎します。</p></dd></div>
   <div><dt>勤務地</dt><dd><p>リモート中心（必要に応じて対面）</p></dd></div>
   <div><dt>選考の流れ</dt><dd><p>カジュアル面談 → 面接（2〜3回） → オファー</p></dd></div>
 </dl>
+<div class="pg-apply"><p>応募・ご相談は、こちらからお気軽にどうぞ。</p><a class="btn dk" href="/contact?type=recruit">応募する</a></div>
 </div></main>
 <footer><div class="w">
   <div class="fg">

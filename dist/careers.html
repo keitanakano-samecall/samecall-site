@@ -964,6 +964,8 @@ b,strong,h4,h5,h6,summary,th{font-weight:600!important}
 .pg-intro{max-width:46em}.pg-intro p{margin:0;line-height:1.9;color:var(--text)}
 .pg-intro .pg-cp{margin:0 0 16px;font-size:clamp(1.3rem,2.2vw,1.75rem);font-weight:600;line-height:1.5;color:var(--ink)}
 .pg-intro .crb{margin-top:28px}
+.pg-val p+p{margin-top:12px}.pg-val b{display:block;margin-bottom:2px;color:var(--ink)}.pg-val .pg-val-nt{margin-top:18px;font-size:.9rem;color:var(--muted)}
+.pg-apply{margin-top:clamp(48px,6vw,72px);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 24px;padding:28px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--line)}.pg-apply p{margin:0;font-weight:600;color:var(--ink)}
 /* ===== コーポレートトップ：上は中央寄せのファーストビュー、下は白地と文字組み ===== */
 .hd2{display:grid;gap:14px;margin:0;color:var(--ink);font-size:.92rem;font-weight:700;letter-spacing:.08em}
 .hd2>span{font:600 clamp(2.6rem,6.4vw,5.4rem)/1 var(--fp);letter-spacing:-.035em;color:var(--ink)}
@@ -1186,8 +1188,11 @@ const sc=()=>document.documentElement.classList.toggle("scrolled",scrollY>8);add
     <li><a href="/careers/cos">Chief of Staff</a><span>代表の右腕として、事業と組織を横断して前に進める役割</span></li>
   </ul></dd></div>
   <div><dt>いまのSamecall</dt><dd><p>2027年の設立に向けて準備中のスタートアップです。退職や異動で担当が替わるときに、前任者の頭の中まで後任へ渡す<a href="/service/tsugu">tsugu</a>と、人とAIの判断を一つの基準にそろえる<a href="/service/samecall">Samecall</a>を手がけています。</p></dd></div>
-  <div><dt>こんな方とお話ししたい</dt><dd><ul><li>現場の判断や暗黙知が、人やAIのあいだで食い違う問題に関心がある方</li><li>立ち上げ期のプロダクトと事業を、手を動かしてつくりたい方</li><li>上記以外の職種でも、まずはお気軽にご相談ください</li></ul></dd></div>
-
+  <div><dt>求める人物像</dt><dd class="pg-val"><p><b>パッション</b>属人化という負債を組織からなくすことに、本気で向き合える方</p>
+<p><b>AIファースト</b>いま使えるテクノロジーで何ができるかを常に試し、最適解を探し続けられる方</p>
+<p><b>顧客第一</b>顧客の現場に足を運び、顧客の成果を何より優先できる方</p><p class="pg-val-nt">専門性はあればなおよし。上記以外の職種でも、まずはお気軽にご相談ください。</p></dd></div>
+</dl>
+<div class="pg-apply"><p>応募・ご相談は、こちらからお気軽にどうぞ。</p><a class="btn dk" href="/contact?type=recruit">応募する</a></div>
 </div></main>
 <footer><div class="w">
   <div class="fg">
