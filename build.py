@@ -231,10 +231,10 @@ NEWS_PAGE = f'''<h1>お知らせ</h1>
 <p class="lead">Samecallからのお知らせです。</p>
 <div class="card">{news_items(NEWS)}</div>'''
 CAREERS = '''<div class="pgh"><h1 class="hd2"><span>RECRUIT</span>採用情報</h1></div>
-<div class="rc-c pg-hero">
-  <p class="rc-cp">属人化という負債のない組織を、<br>一緒につくる仲間を探しています。</p>
-  <p class="rc-tx">下記のポジションを募集しています。まずはカジュアル面談で、お互いのことをお話ししましょう。応募の前提はありません。</p>
-  <div class="crb"><a class="btn wh" href="/contact?type=recruit">カジュアル面談を申し込む</a><a class="btn olw" href="/mission">ミッションを見る</a></div>
+<div class="pg-intro">
+  <p class="pg-cp">属人化という負債のない組織を、<br>一緒につくる仲間を探しています。</p>
+  <p>下記のポジションを募集しています。まずはカジュアル面談で、お互いのことをお話ししましょう。応募の前提はありません。</p>
+  <div class="crb"><a class="btn dk" href="/contact?type=recruit">カジュアル面談を申し込む</a><a class="btn ol" href="/mission">ミッションを見る</a></div>
 </div>
 <dl class="pg-rows">
   <div><dt>募集中のポジション</dt><dd><ul class="pg-jobs">
@@ -269,10 +269,10 @@ JOBS = {
 def job_page(title, lead, catch, about, tasks, must, want, persona):
     li = lambda xs: "<ul>" + "".join(f"<li>{x}</li>" for x in xs) + "</ul>"
     return f'''<div class="pgh"><h1 class="hd2"><span>RECRUIT</span>{title}</h1></div>
-<div class="rc-c pg-hero">
-  <p class="rc-cp">{catch}</p>
-  <p class="rc-tx">{about}</p>
-  <div class="crb"><a class="btn wh" href="/contact?type=recruit">カジュアル面談を申し込む</a><a class="btn olw" href="/careers">採用情報へ戻る</a></div>
+<div class="pg-intro">
+  <p class="pg-cp">{catch}</p>
+  <p>{about}</p>
+  <div class="crb"><a class="btn dk" href="/contact?type=recruit">カジュアル面談を申し込む</a><a class="btn ol" href="/careers">採用情報へ戻る</a></div>
 </div>
 <dl class="pg-rows">
   <div><dt>主な業務</dt><dd>{li(tasks)}</dd></div>

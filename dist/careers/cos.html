@@ -961,6 +961,9 @@ b,strong,h4,h5,h6,summary,th{font-weight:600!important}
 @media(max-width:640px){.pg-rep-g{grid-template-columns:minmax(0,1fr)}}
 .pg-rows ul.pg-jobs{list-style:none;padding:0}.pg-jobs li{display:grid;gap:2px;padding:14px 0;border-bottom:1px solid var(--line)}.pg-jobs li:first-child{padding-top:0}.pg-jobs li:last-child{border-bottom:0;padding-bottom:0}.pg-jobs li+li{margin-top:0}
 .pg-jobs li a{font-size:1.05rem}.pg-jobs li span{font-size:.9rem;color:var(--muted)}
+.pg-intro{max-width:46em}.pg-intro p{margin:0;line-height:1.9;color:var(--text)}
+.pg-intro .pg-cp{margin:0 0 16px;font-size:clamp(1.3rem,2.2vw,1.75rem);font-weight:600;line-height:1.5;color:var(--ink)}
+.pg-intro .crb{margin-top:28px}
 /* ===== コーポレートトップ：上は中央寄せのファーストビュー、下は白地と文字組み ===== */
 .hd2{display:grid;gap:14px;margin:0;color:var(--ink);font-size:.92rem;font-weight:700;letter-spacing:.08em}
 .hd2>span{font:600 clamp(2.6rem,6.4vw,5.4rem)/1 var(--fp);letter-spacing:-.035em;color:var(--ink)}
@@ -1171,10 +1174,10 @@ const sc=()=>document.documentElement.classList.toggle("scrolled",scrollY>8);add
 
 <main class="cpg wd"><div class="w">
 <div class="pgh"><h1 class="hd2"><span>RECRUIT</span>Chief of Staff</h1></div>
-<div class="rc-c pg-hero">
-  <p class="rc-cp">決めることを整理し、<br>会社を前に進める。</p>
-  <p class="rc-tx">代表の右腕として、事業・組織・資金まわりを横断して前に進める役割です。設立準備期の「決めること・やること」を整理し、会社として動ける状態をつくります。</p>
-  <div class="crb"><a class="btn wh" href="/contact?type=recruit">カジュアル面談を申し込む</a><a class="btn olw" href="/careers">採用情報へ戻る</a></div>
+<div class="pg-intro">
+  <p class="pg-cp">決めることを整理し、<br>会社を前に進める。</p>
+  <p>代表の右腕として、事業・組織・資金まわりを横断して前に進める役割です。設立準備期の「決めること・やること」を整理し、会社として動ける状態をつくります。</p>
+  <div class="crb"><a class="btn dk" href="/contact?type=recruit">カジュアル面談を申し込む</a><a class="btn ol" href="/careers">採用情報へ戻る</a></div>
 </div>
 <dl class="pg-rows">
   <div><dt>主な業務</dt><dd><ul><li>経営課題を整理し、重要なプロジェクトを推進・管理する</li><li>設立や資金調達に向けて、事業計画や資料をつくる</li><li>営業・PoC案件の推進や、パートナーとの調整を担う</li><li>採用やオンボーディングなど、組織づくりを進める</li><li>社内の判断ルールやオペレーションを設計する（自社でSamecallを体現する）</li></ul></dd></div>
