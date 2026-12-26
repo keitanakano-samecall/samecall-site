@@ -35,7 +35,7 @@ header = (rd("nav.html").replace("{{G}}", "").replace("{{MODS}}", " st").replace
           + "\n" + rd("nav.js.html"))
 footer = f'''<footer><div class="w">
   <div class="fg">
-    <div><a class="logo" href="/" aria-label="Samecall トップ">{WM}</a><p class="ftag">人が替わっても、<br>AIに任せても、同じ基準で。</p></div>
+    <div><a class="logo" href="/" aria-label="Samecall トップ">{WM}</a><p class="ftag">判断が、<br>人にもAIにも依存しない組織へ。</p></div>
     <div><h4>会社</h4><ul><li><a href="/#solution">ソリューション</a></li><li><a href="/#company">会社概要</a></li><li><a href="/mission">ミッション・ビジョン</a></li><li><a href="/news">お知らせ</a></li><li><a href="/careers">採用</a></li></ul></div>
     <div><h4>ソリューション</h4><ul><li><a href="{E(cfg["service_url"])}/tsugu">tsugu（AI引き継ぎ）</a></li><li><a href="{E(cfg["service_url"])}/samecall">Samecall（判断ナレッジ管理）</a></li></ul></div>
     <div><h4>お問い合わせ</h4><ul><li><a href="{E(cfg["service_url"])}/contact?type=doc">資料請求</a></li><li><a href="/contact">お問い合わせ</a></li><li><a href="/privacy">個人情報の取り扱い</a></li></ul></div>
