@@ -232,7 +232,7 @@ NEWS_PAGE = f'''<h1>お知らせ</h1>
 <div class="card">{news_items(NEWS)}</div>'''
 CAREERS = '''<div class="pgh"><h1 class="hd2"><span>RECRUIT</span>採用情報</h1></div>
 <div class="pg-intro">
-  <p class="pg-cp">属人化という負債のない組織を、<br>一緒につくる仲間を探しています。</p>
+  <p class="pg-cp">属人化を資産に変える組織を、<br>一緒につくる仲間を探しています。</p>
   <p>まずはカジュアル面談から。応募の前提はありません。</p>
   <div class="crb"><a class="btn dk" href="/contact?type=recruit">カジュアル面談を申し込む</a><a class="btn ol" href="/mission">ミッションを見る</a></div>
 </div>
@@ -319,7 +319,7 @@ TOP = f'''<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-{head_meta("Samecall｜属人化という負債を、組織から取り除く。", "Samecallは、判断を組織に残し、人もAIも迷わず動ける仕組みをつくります。引き継ぎ書作成サービス「tsugu」と判断ナレッジ管理「Samecall」を提供しています。", "/")}
+{head_meta("Samecall｜属人化という負債を、組織の資産に変える。", "Samecallは、判断を組織に残し、人もAIも迷わず動ける仕組みをつくります。引き継ぎ書作成サービス「tsugu」と判断ナレッジ管理「Samecall」を提供しています。", "/")}
 {fonts}
 {style}
 </head>
