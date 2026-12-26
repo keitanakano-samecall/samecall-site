@@ -233,13 +233,55 @@ NEWS_PAGE = f'''<h1>お知らせ</h1>
 CAREERS = '''<div class="pgh"><h1 class="hd2"><span>RECRUIT</span>採用情報</h1></div>
 <div class="rc-c pg-hero">
   <p class="rc-cp">属人化という負債のない組織を、<br>一緒につくる仲間を探しています。</p>
-  <p class="rc-tx">決まった求人はまだありません。まずはカジュアル面談で、お互いのことをお話ししましょう。応募の前提はありません。</p>
+  <p class="rc-tx">下記のポジションを募集しています。まずはカジュアル面談で、お互いのことをお話ししましょう。応募の前提はありません。</p>
   <div class="crb"><a class="btn wh" href="/contact?type=recruit">カジュアル面談を申し込む</a><a class="btn olw" href="/mission">ミッションを見る</a></div>
 </div>
 <dl class="pg-rows">
+  <div><dt>募集中のポジション</dt><dd><ul class="pg-jobs">
+    <li><a href="/careers/cpo">CPO（Chief Product Officer）</a><span>tsuguとSamecall、2つのプロダクトの方向性を決める責任者</span></li>
+    <li><a href="/careers/fde">FDE（Forward Deployed Engineer）</a><span>顧客の現場に入り、導入と開発の両方を担うエンジニア</span></li>
+    <li><a href="/careers/cos">Chief of Staff</a><span>代表の右腕として、事業と組織を横断して前に進める役割</span></li>
+  </ul></dd></div>
   <div><dt>いまのSamecall</dt><dd><p>2027年の設立に向けて準備中のスタートアップです。退職や異動で担当が替わるときに、前任者の頭の中まで後任へ渡す<a href="/service/tsugu">tsugu</a>と、人とAIの判断を一つの基準にそろえる<a href="/service/samecall">Samecall</a>を手がけています。</p></dd></div>
-  <div><dt>こんな方とお話ししたい</dt><dd><ul><li>現場の判断や暗黙知が、人やAIのあいだで食い違う問題に関心がある方</li><li>立ち上げ期のプロダクトと事業を、手を動かしてつくりたい方</li><li>エンジニア・デザイナー・事業開発など、職種は問いません</li></ul></dd></div>
-  <div><dt>募集の状況</dt><dd><p>現在、決まった求人の掲載はありません。カジュアル面談では、事業のこと・働き方のことを率直にお話しします。</p></dd></div>
+  <div><dt>こんな方とお話ししたい</dt><dd><ul><li>現場の判断や暗黙知が、人やAIのあいだで食い違う問題に関心がある方</li><li>立ち上げ期のプロダクトと事業を、手を動かしてつくりたい方</li><li>上記以外の職種でも、まずはお気軽にご相談ください</li></ul></dd></div>
+'''
+
+JOBS = {
+  "cpo": ("CPO（Chief Product Officer）", "tsuguとSamecall、2つのプロダクトの方向性を決める責任者", "何をつくり、<br>何をつくらないかを決める。",
+    "tsuguとSamecall、2つのプロダクトの方向性を決め、顧客の現場で確かめながら事業の柱に育てる責任者です。代表と二人三脚で、何をつくり、何をつくらないかを決めます。",
+    ["顧客へのインタビューやPoCから課題を見つけ、仮説を立てて確かめる", "プロダクトの戦略とロードマップを描き、優先順位を決める", "判断台帳やAIのガードレールなど、主要な機能の要件とUXを設計する", "料金とパッケージを設計する", "FDE・エンジニアと連携して、開発を前に進める"],
+    ["BtoB SaaSのプロダクトマネジメント経験（0→1、または1→10）", "顧客の業務を深く理解し、要件に落とし込んだ経験", "生成AI・LLMを使ったプロダクトへの理解"],
+    ["PdMチームの立ち上げ経験", "カスタマーサクセス・業務改善・ナレッジマネジメント領域の知見", "エンタープライズ向けの権限・セキュリティ設計の経験", "自分で手を動かしてプロトタイプをつくれる方"],
+    ["曖昧な状態から、自分で問いを立てられる方", "顧客の現場に足を運ぶことをいとわない方", "「つくらない」判断ができる方"]),
+  "fde": ("FDE（Forward Deployed Engineer）", "顧客の現場に入り、導入と開発の両方を担うエンジニア", "顧客の現場で、<br>プロダクトを完成させる。",
+    "顧客の現場に入り込み、tsuguの引き継ぎ書作成やSamecallのPoCを、エンジニアリングで成功させる役割です。顧客の業務とデータに一番近い場所で、導入と開発の両方を担います。",
+    ["Slack・メール・CRM・GitHubなど、顧客のツールとのデータ連携と取り込みを実装する", "LLMを使った抽出・整理のロジックを調整し、精度を評価する", "PoCを設計・実行し、確認工数や食い違い件数で効果を測る", "現場で得た知見をプロダクトに戻し、共通の機能にする", "顧客の情報システム部門と、権限やセキュリティを調整する"],
+    ["Python・TypeScriptなどでの実務開発経験", "API連携やデータパイプラインの構築経験", "LLMのAPIを使った開発経験", "顧客と直接やりとりしながら開発を進めた経験"],
+    ["Salesforce・Slack・Google Workspaceなど、SaaSとの連携開発の経験", "RAGや、LLMの評価設計の経験", "コンサルティングファームやSIerでの導入経験", "GCP・AWSなどクラウドでの開発・運用経験"],
+    ["顧客の課題を、自分ごととして解ける方", "まず出して、すばやく直すことを楽しめる方", "個別対応と共通化のバランスを考えられる方"]),
+  "cos": ("Chief of Staff", "代表の右腕として、事業と組織を横断して前に進める役割", "決めることを整理し、<br>会社を前に進める。",
+    "代表の右腕として、事業・組織・資金まわりを横断して前に進める役割です。設立準備期の「決めること・やること」を整理し、会社として動ける状態をつくります。",
+    ["経営課題を整理し、重要なプロジェクトを推進・管理する", "設立や資金調達に向けて、事業計画や資料をつくる", "営業・PoC案件の推進や、パートナーとの調整を担う", "採用やオンボーディングなど、組織づくりを進める", "社内の判断ルールやオペレーションを設計する（自社でSamecallを体現する）"],
+    ["事業会社・コンサルティングファーム・スタートアップなどでの事業推進やPMOの経験", "曖昧なテーマを構造化し、関係者を巻き込んで実行した経験", "数字にもとづいて計画を立てた経験"],
+    ["スタートアップの立ち上げや資金調達の経験", "BtoBの営業・事業開発の経験", "経営企画・財務の経験", "人事・採用の経験"],
+    ["何でも引き取り、仕組みにして手放せる方", "代表と率直に議論できる方", "変化の多い状況を楽しめる方"]),
+}
+def job_page(title, lead, catch, about, tasks, must, want, persona):
+    li = lambda xs: "<ul>" + "".join(f"<li>{x}</li>" for x in xs) + "</ul>"
+    return f'''<div class="pgh"><h1 class="hd2"><span>RECRUIT</span>{title}</h1></div>
+<div class="rc-c pg-hero">
+  <p class="rc-cp">{catch}</p>
+  <p class="rc-tx">{about}</p>
+  <div class="crb"><a class="btn wh" href="/contact?type=recruit">カジュアル面談を申し込む</a><a class="btn olw" href="/careers">採用情報へ戻る</a></div>
+</div>
+<dl class="pg-rows">
+  <div><dt>主な業務</dt><dd>{li(tasks)}</dd></div>
+  <div><dt>必須の経験</dt><dd>{li(must)}</dd></div>
+  <div><dt>歓迎する経験</dt><dd>{li(want)}</dd></div>
+  <div><dt>こんな方と働きたい</dt><dd>{li(persona)}</dd></div>
+  <div><dt>雇用形態</dt><dd><p>面談のうえご相談します。設立前のため、業務委託・副業からの参画も歓迎します。</p></dd></div>
+  <div><dt>勤務地</dt><dd><p>リモート中心（必要に応じて対面）</p></dd></div>
+  <div><dt>選考の流れ</dt><dd><p>カジュアル面談 → 面接（2〜3回） → オファー</p></dd></div>
 </dl>'''
 COMPANY_PAGE = f'''<div class="pgh"><h1 class="hd2"><span>COMPANY</span>会社概要</h1></div>
 <dl class="co">
@@ -323,13 +365,16 @@ w("index.html", TOP)
 w("mission.html", MISSION)
 w("contact.html", subpage("お問い合わせ｜Samecall", "Samecallへのお問い合わせはこちらから。", "/contact", CONTACT, script=CONTACT_JS, wide=True))
 w("news.html", subpage("お知らせ｜Samecall", "Samecallからのお知らせ。", "/news", NEWS_PAGE))
-w("careers.html", subpage("採用｜Samecall", "Samecallの採用情報。カジュアル面談を受け付けています。", "/careers", CAREERS, wide=True))
+w("careers.html", subpage("採用｜Samecall", "Samecallの採用情報。CPO・FDE・Chief of Staffを募集しています。", "/careers", CAREERS, wide=True))
+os.makedirs(os.path.join(D, "careers"), exist_ok=True)
+for k, v in JOBS.items():
+    w(f"careers/{k}.html", subpage(f"{v[0]}｜採用｜Samecall", f"Samecallの{v[0]}の募集。{v[1]}。", f"/careers/{k}", job_page(*v), wide=True))
 w("company.html", subpage("会社概要｜Samecall", "Samecallの会社概要。", "/company", COMPANY_PAGE, wide=True))
 w("privacy.html", subpage("個人情報の取り扱い｜Samecall", "Samecallの個人情報の取り扱いについて。", "/privacy", PRIVACY))
 w("404.html", subpage("ページが見つかりません｜Samecall", "", "/404", NOTFOUND, noindex=True))
 w("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
 w("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-  + "".join(f"<url><loc>{BASE}{p}</loc></url>\n" for p in ["/", "/mission", "/company", "/news", "/careers", "/contact", "/privacy"]) + "</urlset>\n")
+  + "".join(f"<url><loc>{BASE}{p}</loc></url>\n" for p in ["/", "/mission", "/company", "/news", "/careers", "/careers/cpo", "/careers/fde", "/careers/cos", "/contact", "/privacy"]) + "</urlset>\n")
 w("_headers", "/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: DENY\n"
   "  Strict-Transport-Security: max-age=31536000\n  Permissions-Policy: camera=(), microphone=(), geolocation=()\n")
 for f in os.listdir(os.path.join(R, "assets")):
