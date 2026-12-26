@@ -241,6 +241,7 @@ CAREERS = '''<div class="pgh"><h1 class="hd2"><span>RECRUIT</span>採用情報</
     <li><a href="/careers/cpo">CPO（Chief Product Officer）</a><span>tsuguとSamecall、2つのプロダクトの方向性を決める責任者</span></li>
     <li><a href="/careers/fde">FDE（Forward Deployed Engineer）</a><span>顧客の現場に入り、導入と開発の両方を担うエンジニア</span></li>
     <li><a href="/careers/cos">Chief of Staff</a><span>代表の右腕として、事業と組織を横断して前に進める役割</span></li>
+    <li><a href="/careers/security">セキュリティエンジニア</a><span>顧客のデータを預かる仕組みを、安全に設計・運用する役割</span></li>
   </ul></dd></div>
   <div><dt>いまのSamecall</dt><dd><p>2027年の設立に向けて準備中のスタートアップです。退職や異動で担当が替わるときに、前任者の頭の中まで後任へ渡す<a href="/service/tsugu">tsugu</a>と、人とAIの判断を一つの基準にそろえる<a href="/service/samecall">Samecall</a>を手がけています。</p></dd></div>
   <div><dt>求める人物像</dt><dd class="pg-val">__VALUES__<p class="pg-val-nt">専門性はあればなおよし。上記以外の職種でも、まずはお気軽にご相談ください。</p></dd></div>
@@ -263,6 +264,10 @@ JOBS = {
     "代表の右腕として、事業・組織・資金まわりを横断して前に進める役割です。設立準備期の「決めること・やること」を整理し、会社として動ける状態をつくります。",
     ["経営課題を整理し、重要なプロジェクトを推進・管理する", "設立や資金調達に向けて、事業計画や資料をつくる", "営業・PoC案件の推進や、パートナーとの調整を担う", "採用やオンボーディングなど、組織づくりを進める", "社内の判断ルールやオペレーションを設計する（自社でSamecallを体現する）"],
     ["事業推進・PMO・経営企画の経験", "スタートアップの立ち上げや資金調達の経験", "BtoBの営業・事業開発の経験", "人事・採用の経験"]),
+  "security": ("セキュリティエンジニア", "顧客のデータを預かる仕組みを、安全に設計・運用する役割", "顧客が安心して、<br>データを預けられる会社にする。",
+    "tsuguもSamecallも、顧客のメール・チャット・CRMなど、社外に出せない情報を扱います。プロダクトと会社の両方のセキュリティを設計・運用し、顧客が安心してデータを預けられる状態をつくる役割です。",
+    ["プロダクトの権限設計・データの暗号化・ログ管理など、セキュリティの設計と実装", "AIに渡すデータの範囲と保管のルールを決め、仕組みにする", "顧客のセキュリティチェックシートへの回答と、情報システム部門との調整", "社内の情報セキュリティ規程とアカウント・端末の管理", "ISMSやSOC 2など、第三者認証の取得に向けた準備"],
+    ["クラウド（GCP・AWSなど）でのセキュリティ設計・運用の経験", "SaaSの権限設計や、監査ログの設計・運用の経験", "セキュリティチェックシートの対応や、ISMS・SOC 2の取得・運用の経験", "生成AI・LLMを使ったシステムのリスク評価の経験"]),
 }
 APPLY = '''<div class="pg-apply"><p>応募・ご相談は、こちらからお気軽にどうぞ。</p><a class="btn dk" href="/contact?type=recruit">応募する</a></div>'''
 CAREERS = CAREERS.replace("__VALUES__", VALUES).replace("__APPLY__", APPLY)
@@ -365,7 +370,7 @@ w("index.html", TOP)
 w("mission.html", MISSION)
 w("contact.html", subpage("お問い合わせ｜Samecall", "Samecallへのお問い合わせはこちらから。", "/contact", CONTACT, script=CONTACT_JS, wide=True))
 w("news.html", subpage("お知らせ｜Samecall", "Samecallからのお知らせ。", "/news", NEWS_PAGE))
-w("careers.html", subpage("採用｜Samecall", "Samecallの採用情報。CPO・FDE・Chief of Staffを募集しています。", "/careers", CAREERS, wide=True))
+w("careers.html", subpage("採用｜Samecall", "Samecallの採用情報。CPO・FDE・Chief of Staff・セキュリティエンジニアを募集しています。", "/careers", CAREERS, wide=True))
 os.makedirs(os.path.join(D, "careers"), exist_ok=True)
 for k, v in JOBS.items():
     w(f"careers/{k}.html", subpage(f"{v[0]}｜採用｜Samecall", f"Samecallの{v[0]}の募集。{v[1]}。", f"/careers/{k}", job_page(*v), wide=True))
@@ -374,7 +379,7 @@ w("privacy.html", subpage("個人情報の取り扱い｜Samecall", "Samecallの
 w("404.html", subpage("ページが見つかりません｜Samecall", "", "/404", NOTFOUND, noindex=True))
 w("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
 w("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-  + "".join(f"<url><loc>{BASE}{p}</loc></url>\n" for p in ["/", "/mission", "/company", "/news", "/careers", "/careers/cpo", "/careers/fde", "/careers/cos", "/contact", "/privacy"]) + "</urlset>\n")
+  + "".join(f"<url><loc>{BASE}{p}</loc></url>\n" for p in ["/", "/mission", "/company", "/news", "/careers", "/careers/cpo", "/careers/fde", "/careers/cos", "/careers/security", "/contact", "/privacy"]) + "</urlset>\n")
 w("_headers", "/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: DENY\n"
   "  Strict-Transport-Security: max-age=31536000\n  Permissions-Policy: camera=(), microphone=(), geolocation=()\n")
 for f in os.listdir(os.path.join(R, "assets")):
