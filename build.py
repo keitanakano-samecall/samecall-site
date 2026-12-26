@@ -241,6 +241,25 @@ CAREERS = '''<div class="pgh"><h1 class="hd2"><span>RECRUIT</span>採用情報</
   <div><dt>こんな方とお話ししたい</dt><dd><ul><li>現場の判断や暗黙知が、人やAIのあいだで食い違う問題に関心がある方</li><li>立ち上げ期のプロダクトと事業を、手を動かしてつくりたい方</li><li>エンジニア・デザイナー・事業開発など、職種は問いません</li></ul></dd></div>
   <div><dt>募集の状況</dt><dd><p>現在、決まった求人の掲載はありません。カジュアル面談では、事業のこと・働き方のことを率直にお話しします。</p></dd></div>
 </dl>'''
+COMPANY_PAGE = f'''<div class="pgh"><h1 class="hd2"><span>COMPANY</span>会社概要</h1></div>
+<dl class="co">
+  <dt>会社名</dt><dd>{E(cfg["company"])}</dd>
+  <dt>代表者</dt><dd>{E(cfg["representative"])}</dd>
+  <dt>設立</dt><dd>2027年予定（創業準備中）</dd>
+  <dt>事業内容</dt><dd>AI引き継ぎサービス「<a href="/service/tsugu">tsugu</a>」の開発・提供<br>判断ナレッジ管理「<a href="/service/samecall">Samecall</a>」の開発・提供</dd>
+</dl>
+<!-- 代表紹介：公開するときはこのコメントを外して中身を書く
+<section class="pg-rep">
+  <h2 class="pg-h2">代表紹介</h2>
+  <div class="pg-rep-g">
+    <img src="/rep.jpg" alt="" width="480" height="600">
+    <div>
+      <p class="pg-rep-n">代表 {E(cfg["representative"])}</p>
+      <p>経歴・ひとこと</p>
+    </div>
+  </div>
+</section>
+-->'''
 SUB_CSS = SUB_CSS.replace("</style>", """.nl{list-style:none;margin:0;padding:0}
 .nl li{display:grid;grid-template-columns:7em 6em minmax(0,1fr);gap:8px 16px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--line)}
 .nl li:first-child{padding-top:0}.nl li:last-child{border-bottom:0;padding-bottom:0}
@@ -305,6 +324,7 @@ w("mission.html", MISSION)
 w("contact.html", subpage("お問い合わせ｜Samecall", "Samecallへのお問い合わせはこちらから。", "/contact", CONTACT, script=CONTACT_JS, wide=True))
 w("news.html", subpage("お知らせ｜Samecall", "Samecallからのお知らせ。", "/news", NEWS_PAGE))
 w("careers.html", subpage("採用｜Samecall", "Samecallの採用情報。カジュアル面談を受け付けています。", "/careers", CAREERS, wide=True))
+w("company.html", subpage("会社概要｜Samecall", "Samecallの会社概要。", "/company", COMPANY_PAGE, noindex=True, wide=True))
 w("privacy.html", subpage("個人情報の取り扱い｜Samecall", "Samecallの個人情報の取り扱いについて。", "/privacy", PRIVACY))
 w("404.html", subpage("ページが見つかりません｜Samecall", "", "/404", NOTFOUND, noindex=True))
 w("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
