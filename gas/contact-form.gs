@@ -34,7 +34,7 @@ function doGet(e) {
   if (e && e.parameter && e.parameter.test) {
     try {
       save_({kind: 'テスト', company: 'テスト送信', name: '-', email: 'test@example.com', tel: '', message: '動作確認', page: 'doGet test'});
-      return text_('ok: テスト行を書き込みました');
+      return text_('ok: テスト行を書き込みました / 通知メール: ' + (NOTIFY_TO ? NOTIFY_TO + ' に送信しました' : '宛先が空なので送っていません（NOTIFY_TO）'));
     } catch (err) {
       return text_('error: ' + err);
     }
