@@ -1,7 +1,7 @@
 {
   "domain": "samecall.ai",
   "service_url": "/service",
-  "form_endpoint": "https://script.google.com/macros/s/AKfycbwrEEUfnEbgdfbg3zUKpNFIzR8ILDoUZ8TKCnViikJ2_sGFST6HwYgukljEVacAttbX/exec",
+  "form_endpoint": "https://script.google.com/macros/s/AKfycbwc2FPidgJfuQPu7C_Kl15X53CpBwDrCPVG58_BhPL1p4XvBxyPAzihGokH1f4msZ_g/exec",
   "company": "Samecall",
   "copyright": "Samecall",
   "representative": "中野 景太",
